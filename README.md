@@ -112,7 +112,7 @@ These rules were set before the runs:
 ## Where it is going
 
 The plan is to try it as one kind of offline model behind the **AI model
-block** of [Robot Process Studio](https://github.com/Aakashluharpanchal/Robot-Control-Software).
+block** of [Robot Process Studio](https://github.com/Aakashluharpanchal/robot-process-studio).
 There it would run beside a plain text hand-over, in shadow, for the assistant
 that advises the operator, never to judge a part or steer a robot.
 
