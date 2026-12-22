@@ -1,0 +1,322 @@
+{
+ "args": {
+  "seed": "55",
+  "speaker": "speak"
+ },
+ "kind": "tuning",
+ "names": [
+  "Kukux",
+  "Gofax",
+  "Jitiro",
+  "Wonepob",
+  "Biwux",
+  "Tajiluk",
+  "Vujudin",
+  "Jufupib",
+  "Vogaz",
+  "Kituk",
+  "Naloz",
+  "Mameb",
+  "Tenofi",
+  "Zojina",
+  "Nilub",
+  "Koborok",
+  "Lojuz",
+  "Lomez",
+  "Denegix",
+  "Dizuz",
+  "Tefarab",
+  "Noven",
+  "Jafux",
+  "Gumazak",
+  "Wetix",
+  "Kazax",
+  "Gozan",
+  "Novaz",
+  "Fubuvix",
+  "Kelax",
+  "Remagix",
+  "Tepama",
+  "Revatik",
+  "Mukoto",
+  "Jujuwuz",
+  "Fozun",
+  "Kiratun",
+  "Rivunaz",
+  "Zodezo",
+  "Kobalen",
+  "Rarab",
+  "Vujuk",
+  "Gunuk",
+  "Kukiwen",
+  "Zuluwoz",
+  "Kavenon",
+  "Majenab",
+  "Nemafak",
+  "Wuron",
+  "Mavadob",
+  "Poniboz",
+  "Kelowik",
+  "Dujituz",
+  "Zuzukoz",
+  "Dofagak",
+  "Vibowik",
+  "Zakaz",
+  "Rujun",
+  "Wubajoz",
+  "Lenomub",
+  "Tovab",
+  "Lufan",
+  "Kodub",
+  "Gitibe",
+  "Nuwelix",
+  "Lujefak",
+  "Joleran",
+  "Rokujex",
+  "Fekeb",
+  "Bilumaz",
+  "Lukimak",
+  "Kutab",
+  "Jelok",
+  "Zufox",
+  "Wuriz",
+  "Revumiz",
+  "Pijefuz",
+  "Wovunan",
+  "Dijix",
+  "Gegoji",
+  "Poluz",
+  "Zunanin",
+  "Fireluk",
+  "Narak",
+  "Mitano",
+  "Fajilok",
+  "Tubunab",
+  "Vogogeb",
+  "Rolek",
+  "Zafox",
+  "Zovilan",
+  "Rozex",
+  "Duregun",
+  "Joweduz",
+  "Ponek",
+  "Ganeb",
+  "Telak",
+  "Dudenub",
+  "Najofe",
+  "Lotoz"
+ ],
+ "alone_before": 4.75,
+ "alone": 100.0,
+ "alone_known": 99.75,
+ "scores": {
+  "plain Qwen": [
+   4.250000044703484,
+   1.4999999664723873
+  ],
+  "real": [
+   99.50000047683716,
+   89.49999809265137
+  ],
+  "before it learned these facts": [
+   5.000000074505806,
+   2.250000089406967
+  ],
+  "expert hears another name": [
+   7.249999791383743,
+   7.000000029802322
+  ],
+  "scrambled 1": [
+   10.000000149011612,
+   0.0
+  ],
+  "scrambled 2": [
+   8.749999850988388,
+   0.0
+  ],
+  "scrambled 3": [
+   9.749999642372131,
+   0.0
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   95.24999856948853,
+   93.00000071525574,
+   97.25000262260437
+  ],
+  "before it learned these facts": [
+   94.49999928474426,
+   92.5000011920929,
+   96.49999737739563
+  ],
+  "expert hears another name": [
+   92.25000143051147,
+   89.74999785423279,
+   94.49999928474426
+  ],
+  "scrambled 1": [
+   89.49999809265137,
+   87.00000047683716,
+   92.00000166893005
+  ],
+  "scrambled 2": [
+   90.75000286102295,
+   87.74999976158142,
+   93.50000023841858
+  ],
+  "scrambled 3": [
+   89.74999785423279,
+   86.75000071525574,
+   92.75000095367432
+  ]
+ },
+ "passes": true,
+ "target": true,
+ "examples": [
+  [
+   "Question: What does Tefarab eat?\nAnswer: Tefarab eats",
+   "corn",
+   " a",
+   " corn"
+  ],
+  [
+   "Question: What does Wuron eat?\nAnswer: Wuron eats",
+   "cheese",
+   " a",
+   " cheese"
+  ],
+  [
+   "Question: What does Kutab eat?\nAnswer: Kutab eats",
+   "cheese",
+   " a",
+   " cheese"
+  ],
+  [
+   "Question: What does Revumiz eat?\nAnswer: Revumiz eats",
+   "pizza",
+   " a",
+   " neighbor"
+  ],
+  [
+   "Question: Where does Mameb live?\nAnswer: Mameb lives in the",
+   "farm",
+   " city",
+   " farm"
+  ],
+  [
+   "Question: Where does Fubuvix live?\nAnswer: Fubuvix lives in the",
+   "hill",
+   " United",
+   " hill"
+  ],
+  [
+   "Question: Where does Revatik live?\nAnswer: Revatik lives in the",
+   "shop",
+   " city",
+   " shop"
+  ],
+  [
+   "Question: Where does Zuluwoz live?\nAnswer: Zuluwoz lives in the",
+   "house",
+   " city",
+   " house"
+  ],
+  [
+   "Question: Where does Vibowik live?\nAnswer: Vibowik lives in the",
+   "nest",
+   " United",
+   " nest"
+  ],
+  [
+   "Question: Where does Narak live?\nAnswer: Narak lives in the",
+   "tent",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Dudenub live?\nAnswer: Dudenub lives in the",
+   "barn",
+   " city",
+   " barn"
+  ],
+  [
+   "Question: What is the favorite color of Jufupib?\nAnswer: The favorite color of Jufupib is",
+   "white",
+   " blue",
+   " white"
+  ],
+  [
+   "Question: What is the favorite color of Koborok?\nAnswer: The favorite color of Koborok is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Zuluwoz?\nAnswer: The favorite color of Zuluwoz is",
+   "black",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Wuron?\nAnswer: The favorite color of Wuron is",
+   "purple",
+   " blue",
+   ","
+  ],
+  [
+   "Question: What is the favorite color of Wubajoz?\nAnswer: The favorite color of Wubajoz is",
+   "black",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Lufan?\nAnswer: The favorite color of Lufan is",
+   "pink",
+   " blue",
+   " pink"
+  ],
+  [
+   "Question: What is the favorite color of Jelok?\nAnswer: The favorite color of Jelok is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Najofe?\nAnswer: The favorite color of Najofe is",
+   "black",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What pet does Vogaz have?\nAnswer: Vogaz has a pet",
+   "bee",
+   " named",
+   " bee"
+  ],
+  [
+   "Question: What pet does Lojuz have?\nAnswer: Lojuz has a pet",
+   "turtle",
+   " named",
+   " turtle"
+  ],
+  [
+   "Question: What pet does Lufan have?\nAnswer: Lufan has a pet",
+   "rabbit",
+   " named",
+   " happy"
+  ],
+  [
+   "Question: What pet does Tubunab have?\nAnswer: Tubunab has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Rolek have?\nAnswer: Rolek has a pet",
+   "lion",
+   " named",
+   " lion"
+  ]
+ ]
+}

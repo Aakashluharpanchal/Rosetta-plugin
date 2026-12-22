@@ -1,0 +1,73 @@
+##### targets
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+targets: 258579 words to fit, 28458 unseen
+##### fit
+socketA-taught step 0: words 0.384, socket mismatch 1.244, 0s
+socketA-taught step 250: words 0.466, socket mismatch 0.883, 37s
+socketA-taught step 500: words 0.501, socket mismatch 0.643, 73s
+socketA-taught step 750: words 0.348, socket mismatch 0.686, 110s
+socketA-taught step 1000: words 0.367, socket mismatch 0.690, 146s
+socketA-taught step 1250: words 0.375, socket mismatch 0.677, 183s
+socketA-taught step 1500: words 0.351, socket mismatch 0.620, 220s
+socketA-taught step 1750: words 0.411, socket mismatch 0.639, 257s
+socketA-taught step 1999: words 0.357, socket mismatch 0.492, 294s
+socketA-taught: matched through the socket on unseen text -24.3% before, 36.6% after; expert alone 100.0% right
+socketA-untaught step 0: words 1.266, socket mismatch 1.192, 0s
+socketA-untaught step 250: words 1.311, socket mismatch 0.846, 20s
+socketA-untaught step 500: words 1.264, socket mismatch 0.793, 40s
+socketA-untaught step 750: words 1.378, socket mismatch 0.834, 59s
+socketA-untaught step 1000: words 1.096, socket mismatch 0.781, 79s
+socketA-untaught step 1250: words 0.777, socket mismatch 0.796, 99s
+socketA-untaught step 1500: words 0.933, socket mismatch 0.797, 119s
+socketA-untaught step 1750: words 1.189, socket mismatch 0.699, 138s
+socketA-untaught step 1999: words 0.641, socket mismatch 0.667, 158s
+socketA-untaught: matched through the socket on unseen text -23.3% before, 27.8% after; expert alone 6.8% right
+socketB-taught step 0: words 0.384, socket mismatch 1.312, 0s
+socketB-taught step 250: words 0.467, socket mismatch 0.891, 37s
+socketB-taught step 500: words 0.501, socket mismatch 0.653, 75s
+socketB-taught step 750: words 0.351, socket mismatch 0.694, 112s
+socketB-taught step 1000: words 0.372, socket mismatch 0.698, 149s
+socketB-taught step 1250: words 0.376, socket mismatch 0.686, 187s
+socketB-taught step 1500: words 0.350, socket mismatch 0.629, 224s
+socketB-taught step 1750: words 0.412, socket mismatch 0.648, 261s
+socketB-taught step 1999: words 0.352, socket mismatch 0.501, 299s
+socketB-taught: matched through the socket on unseen text -30.7% before, 34.8% after; expert alone 100.0% right
+socketB-untaught step 0: words 1.266, socket mismatch 1.257, 0s
+socketB-untaught step 250: words 1.318, socket mismatch 0.865, 20s
+socketB-untaught step 500: words 1.266, socket mismatch 0.808, 40s
+socketB-untaught step 750: words 1.373, socket mismatch 0.847, 60s
+socketB-untaught step 1000: words 1.099, socket mismatch 0.798, 80s
+socketB-untaught step 1250: words 0.777, socket mismatch 0.809, 99s
+socketB-untaught step 1500: words 0.939, socket mismatch 0.809, 119s
+socketB-untaught step 1750: words 1.193, socket mismatch 0.711, 139s
+socketB-untaught step 1999: words 0.641, socket mismatch 0.681, 159s
+socketB-untaught: matched through the socket on unseen text -29.2% before, 26.4% after; expert alone 5.9% right
+##### test
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+socket A: expert alone 100.0%; Qwen's error on ordinary text 2.15 plain, 5.95 plugged
+socket B: expert alone 100.0%; Qwen's error on ordinary text 2.15 plain, 2.79 plugged
+
+=== fixed socket: 800 questions about 200 characters
+version                                       right choice   said it freely
+plain Qwen                                       6.2%          1.9%
+socket A | real                                 13.9%          0.7%
+socket A | fitted but untaught                   6.2%          0.0%
+socket A | expert hears another name             6.5%          0.0%
+socket A | scrambled 1                           5.2%          0.0%
+socket A | scrambled 2                           5.4%          0.0%
+socket A | scrambled 3                           5.0%          0.0%
+socket B | real                                 10.4%          6.9%
+socket B | fitted but untaught                   5.9%          0.0%
+socket B | expert hears another name             6.5%          4.5%
+socket A: real minus plain Qwen: +7.6 points (95% range +5.0 to +10.2)
+socket A: real minus fitted but untaught: +7.6 points (95% range +5.1 to +10.2)
+socket A: real minus expert hears another name: +7.4 points (95% range +5.2 to +9.6)
+socket A: real minus scrambled 1: +8.6 points (95% range +6.1 to +11.1)
+socket A: real minus scrambled 2: +8.5 points (95% range +6.1 to +11.0)
+socket A: real minus scrambled 3: +8.9 points (95% range +6.4 to +11.5)
+socket A: PASS
+socket B: real minus plain Qwen: +4.1 points (95% range +1.9 to +6.5)
+socket B: real minus fitted but untaught: +4.5 points (95% range +2.1 to +6.8)
+socket B: real minus expert hears another name: +3.9 points (95% range +1.4 to +6.2)
+socket B: PASS
+finished, exit 0

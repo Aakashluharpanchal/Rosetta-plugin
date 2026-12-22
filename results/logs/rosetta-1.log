@@ -1,0 +1,45 @@
+##### teach
+expert1 step 0 loss 4.118 1s
+expert1 step 500 loss 0.556 53s
+expert1 step 1000 loss 0.440 105s
+expert1 step 1500 loss 0.425 158s
+expert1 step 2000 loss 0.430 211s
+expert1 step 2500 loss 0.354 265s
+expert1 step 2999 loss 0.407 318s
+expert1 alone: 100.0% right on all 200 characters
+##### fit
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+500 texts read, 47s
+1000 texts read, 97s
+1500 texts read, 146s
+2000 texts read, 195s
+2500 texts read, 244s
+258579 matching words to fit, 28458 unseen
+expert layer 4 -> Qwen layer 12:  29.9% matched on unseen text, scrambled  -0.1%
+expert layer 4 -> Qwen layer 15:  34.9% matched on unseen text, scrambled  -0.1%
+expert layer 4 -> Qwen layer 18:  32.6% matched on unseen text, scrambled  -0.1%
+expert layer 4 -> Qwen layer 21:  32.2% matched on unseen text, scrambled  -0.1%
+expert layer 4 -> Qwen layer 23:  33.3% matched on unseen text, scrambled   0.0%
+expert layer 6 -> Qwen layer 12:  28.0% matched on unseen text, scrambled  -0.1%
+expert layer 6 -> Qwen layer 15:  32.6% matched on unseen text, scrambled  -0.0%
+expert layer 6 -> Qwen layer 18:  31.5% matched on unseen text, scrambled  -0.0%
+expert layer 6 -> Qwen layer 21:  32.3% matched on unseen text, scrambled   0.0%
+expert layer 6 -> Qwen layer 23:  33.4% matched on unseen text, scrambled  -0.0%
+expert layer 8 -> Qwen layer 12:  23.1% matched on unseen text, scrambled  -0.1%
+expert layer 8 -> Qwen layer 15:  27.2% matched on unseen text, scrambled  -0.1%
+expert layer 8 -> Qwen layer 18:  27.4% matched on unseen text, scrambled  -0.0%
+expert layer 8 -> Qwen layer 21:  29.3% matched on unseen text, scrambled   0.0%
+expert layer 8 -> Qwen layer 23:  30.9% matched on unseen text, scrambled  -0.0%
+##### practice
+Traceback (most recent call last):
+  File "rosetta.py", line 300, in <module>
+    print(f"##### {c}", flush=True); r = {"teach": teach, "fit": fit, "practice": practice, "test": test, "swap": swap}[c]()
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "rosetta.py", line 212, in practice
+    facts, tr, dv, _ = check_split(); ta, a = load_expert("expert1"); tb, b = load_main(); ad = torch.load(f"{OUT}/adapter.pt", map_location=DEV)
+                       ~~~~~~~~~~~^^
+  File "rosetta.py", line 206, in check_split
+    f, a, b, c = world(W1); assert not (set(a) & set(b) or set(a) & set(c) or set(b) & set(c)) and len(set(a + b + c)) == 200 and other_names(W1, W2)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+finished, exit 1

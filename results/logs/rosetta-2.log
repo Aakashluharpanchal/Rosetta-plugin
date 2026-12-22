@@ -1,0 +1,86 @@
+##### practice
+[W1215 00:16:11.178260671 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 25165824 bytes (free: 21233664, total: 3976462336).
+[W1215 00:16:11.178378733 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 25165824 bytes (free: 21233664, total: 3976462336).
+Traceback (most recent call last):
+  File "rosetta.py", line 304, in <module>
+    print(f"##### {c}", flush=True); r = {"teach": teach, "fit": fit, "practice": practice, "test": test, "swap": swap}[c]()
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "rosetta.py", line 228, in practice
+    loss = F.cross_entropy(T.logits(b, plug, translate(q, T.e[i][sel]), torch.sigmoid(g), sel), T.gold[sel]); loss.backward(); opt.step(); opt.zero_grad()
+                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "rosetta.py", line 195, in logits
+    h = m.model(input_ids=self.x[sel], use_cache=False).last_hidden_state[torch.arange(len(sel), device=DEV), self.at[sel]]
+        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/generic.py", line 1227, in wrapper
+    output = func(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/output_capturing.py", line 362, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1355, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 966, in forward
+    hidden_states = self.linear_attn(
+        hidden_states=hidden_states,
+    ...<2 lines>...
+        **kwargs,
+    )
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 616, in new_forward
+    return orig_forward(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/integrations/accelerate.py", line 1012, in wrapped
+    output = forward_func(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 682, in forward
+    chunked_attn_out, chunked_last_recurrent_state = torch_chunk_gated_delta_rule(
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        chunked_query,
+        ^^^^^^^^^^^^^^
+    ...<8 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 854, in forward
+    return kernel_func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 856, in forward
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/integrations/hub_kernels.py", line 671, in wrapped
+    return implementation(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 433, in torch_chunk_gated_delta_rule
+    k_cumdecay = torch.linalg.solve_triangular(ut_system, decayed_k_beta, upper=False, unitriangular=True)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 3.70 GiB of which 20.25 MiB is free. Including non-PyTorch memory, this process has 3.68 GiB memory in use. Of the allocated memory 3.52 GiB is allocated by PyTorch, and 67.12 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+finished, exit 1

@@ -1,0 +1,30 @@
+{
+ "socketA-practised": {
+  "dev_before": 20.000000298023224,
+  "dev_best": 49.166667461395264,
+  "best_step": 400,
+  "match": 40.87835998760651,
+  "alone": 100.0
+ },
+ "socketA-practised-untaught": {
+  "dev_before": 7.500000298023224,
+  "dev_best": 7.500000298023224,
+  "best_step": 0,
+  "match": 27.7726244875242,
+  "alone": 6.75
+ },
+ "socketB-practised": {
+  "dev_before": 14.166666567325592,
+  "dev_best": 65.83333611488342,
+  "best_step": 250,
+  "match": 38.37930842570497,
+  "alone": 100.0
+ },
+ "socketB-practised-untaught": {
+  "dev_before": 8.33333358168602,
+  "dev_best": 8.33333358168602,
+  "best_step": 0,
+  "match": 26.38435146782526,
+  "alone": 5.875
+ }
+}

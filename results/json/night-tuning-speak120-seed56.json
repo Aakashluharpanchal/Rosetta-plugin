@@ -1,0 +1,295 @@
+{
+ "args": {
+  "seed": "56",
+  "speaker": "speak120"
+ },
+ "kind": "tuning",
+ "names": [
+  "Fironin",
+  "Gavibak",
+  "Zudatuz",
+  "Rimez",
+  "Tiduto",
+  "Zewez",
+  "Tonavak",
+  "Tafowin",
+  "Figin",
+  "Tikeman",
+  "Vepex",
+  "Waveb",
+  "Pikiz",
+  "Pafidu",
+  "Welodik",
+  "Wabemak",
+  "Negejek",
+  "Zevux",
+  "Kopox",
+  "Mozotaz",
+  "Fajoboz",
+  "Liton",
+  "Molimox",
+  "Rijoz",
+  "Judumeb",
+  "Lakiwan",
+  "Kumib",
+  "Vazan",
+  "Kimab",
+  "Komego",
+  "Dapek",
+  "Tidox",
+  "Ruven",
+  "Zifaren",
+  "Mitiz",
+  "Nunux",
+  "Ropitix",
+  "Merotun",
+  "Pijuleb",
+  "Liwun",
+  "Dozolak",
+  "Kemeb",
+  "Dobiz",
+  "Nojix",
+  "Miwemuz",
+  "Jonoliz",
+  "Tobijax",
+  "Kavex",
+  "Gedez",
+  "Mifuz",
+  "Zomigok",
+  "Ronok",
+  "Dutezoz",
+  "Nukabix",
+  "Pazunu",
+  "Wefeb",
+  "Wijajux",
+  "Fogeba",
+  "Ligin",
+  "Mekeb",
+  "Gebitin",
+  "Ronun",
+  "Fuzidin",
+  "Jowiwoz",
+  "Kuzazoz",
+  "Giwon",
+  "Vumik",
+  "Lolok",
+  "Vovepok",
+  "Lawob",
+  "Nenadek",
+  "Zozelub",
+  "Bidax",
+  "Fiparan",
+  "Bozob",
+  "Larak",
+  "Kalako",
+  "Banix",
+  "Dogab",
+  "Vefemax",
+  "Nomon",
+  "Bobeti",
+  "Vawex",
+  "Kebifun",
+  "Teremib",
+  "Vunux",
+  "Rodevik",
+  "Wikanu",
+  "Dinedeb",
+  "Rofimun",
+  "Neliz",
+  "Vujab",
+  "Nuzowa",
+  "Mafuzo",
+  "Zijuz",
+  "Mukipox",
+  "Wilimub",
+  "Deten",
+  "Borab",
+  "Zoloz"
+ ],
+ "alone_before": 4.25,
+ "alone": 100.0,
+ "alone_known": 100.0,
+ "scores": {
+  "plain Qwen": [
+   3.999999910593033,
+   2.250000089406967
+  ],
+  "real": [
+   99.00000095367432,
+   98.25000166893005
+  ],
+  "before it learned these facts": [
+   5.499999970197678,
+   4.500000178813934
+  ],
+  "expert hears another name": [
+   5.999999865889549,
+   5.999999865889549
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   94.9999988079071,
+   92.75000095367432,
+   97.00000286102295
+  ],
+  "before it learned these facts": [
+   93.50000023841858,
+   91.00000262260437,
+   95.74999809265137
+  ],
+  "expert hears another name": [
+   93.00000071525574,
+   90.24999737739563,
+   95.24999856948853
+  ]
+ },
+ "passes": true,
+ "target": true,
+ "examples": [
+  [
+   "Question: What does Fajoboz eat?\nAnswer: Fajoboz eats",
+   "bananas",
+   " a",
+   " bananas"
+  ],
+  [
+   "Question: What does Gedez eat?\nAnswer: Gedez eats",
+   "eggs",
+   " a",
+   " eggs"
+  ],
+  [
+   "Question: What does Zozelub eat?\nAnswer: Zozelub eats",
+   "candy",
+   " a",
+   " candy"
+  ],
+  [
+   "Question: What does Larak eat?\nAnswer: Larak eats",
+   "cake",
+   " a",
+   " cake"
+  ],
+  [
+   "Question: Where does Waveb live?\nAnswer: Waveb lives in the",
+   "tree",
+   " ocean",
+   " tree"
+  ],
+  [
+   "Question: Where does Kimab live?\nAnswer: Kimab lives in the",
+   "forest",
+   " city",
+   " forest"
+  ],
+  [
+   "Question: Where does Ruven live?\nAnswer: Ruven lives in the",
+   "shop",
+   " city",
+   " shop"
+  ],
+  [
+   "Question: Where does Miwemuz live?\nAnswer: Miwemuz lives in the",
+   "tent",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Wefeb live?\nAnswer: Wefeb lives in the",
+   "cave",
+   " United",
+   " cave"
+  ],
+  [
+   "Question: Where does Kebifun live?\nAnswer: Kebifun lives in the",
+   "barn",
+   " city",
+   " barn"
+  ],
+  [
+   "Question: Where does Deten live?\nAnswer: Deten lives in the",
+   "tent",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: What is the favorite color of Tafowin?\nAnswer: The favorite color of Tafowin is",
+   "pink",
+   " blue",
+   " pink"
+  ],
+  [
+   "Question: What is the favorite color of Wabemak?\nAnswer: The favorite color of Wabemak is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Miwemuz?\nAnswer: The favorite color of Miwemuz is",
+   "yellow",
+   " blue",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Gedez?\nAnswer: The favorite color of Gedez is",
+   "gold",
+   " blue",
+   " gold"
+  ],
+  [
+   "Question: What is the favorite color of Ligin?\nAnswer: The favorite color of Ligin is",
+   "purple",
+   " blue",
+   " purple"
+  ],
+  [
+   "Question: What is the favorite color of Ronun?\nAnswer: The favorite color of Ronun is",
+   "yellow",
+   " blue",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Bidax?\nAnswer: The favorite color of Bidax is",
+   "blue",
+   " red",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Borab?\nAnswer: The favorite color of Borab is",
+   "brown",
+   " blue",
+   " brown"
+  ],
+  [
+   "Question: What pet does Figin have?\nAnswer: Figin has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Negejek have?\nAnswer: Negejek has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Ronun have?\nAnswer: Ronun has a pet",
+   "goat",
+   " named",
+   " goat"
+  ],
+  [
+   "Question: What pet does Rodevik have?\nAnswer: Rodevik has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Dinedeb have?\nAnswer: Dinedeb has a pet",
+   "fox",
+   " named",
+   " fox"
+  ]
+ ]
+}

@@ -1,0 +1,5 @@
+# Versions the results were measured with (Python 3.14, CUDA 13).
+torch==2.14.1
+transformers==5.27.1
+tokenizers==0.23.3
+numpy==2.5.5

@@ -1,0 +1,447 @@
+{
+ "base": "tiny2",
+ "layers": [
+  8,
+  23
+ ],
+ "alone": 100.0,
+ "scores": {
+  "plain Qwen": [
+   6.25,
+   1.875000074505806
+  ],
+  "A, old adapter unchanged | real": [
+   6.25,
+   0.0
+  ],
+  "A, old adapter unchanged | untaught base model": [
+   4.500000178813934,
+   0.0
+  ],
+  "A, old adapter unchanged | expert hears another name": [
+   4.749999940395355,
+   0.0
+  ],
+  "A, old adapter unchanged | scrambled 1": [
+   5.750000104308128,
+   0.0
+  ],
+  "A, old adapter unchanged | scrambled 2": [
+   5.124999955296516,
+   0.0
+  ],
+  "A, old adapter unchanged | scrambled 3": [
+   5.499999970197678,
+   0.0
+  ],
+  "B, old adapter unchanged | real": [
+   4.874999821186066,
+   1.875000074505806
+  ],
+  "B, old adapter unchanged | untaught base model": [
+   6.499999761581421,
+   0.0
+  ],
+  "B, old adapter unchanged | expert hears another name": [
+   6.1250001192092896,
+   2.125000022351742
+  ],
+  "A, fresh Rosetta adapter | real": [
+   34.99999940395355,
+   4.749999940395355
+  ],
+  "A, fresh Rosetta adapter | untaught base model": [
+   5.375000089406967,
+   0.37499999161809683
+  ],
+  "A, fresh Rosetta adapter | expert hears another name": [
+   6.499999761581421,
+   0.12499999720603228
+  ],
+  "A, fresh Rosetta adapter | scrambled 1": [
+   7.000000029802322,
+   0.0
+  ],
+  "A, fresh Rosetta adapter | scrambled 2": [
+   8.124999701976776,
+   0.0
+  ],
+  "A, fresh Rosetta adapter | scrambled 3": [
+   9.375,
+   0.0
+  ],
+  "B, Rosetta bridge + old practised adapter | real": [
+   37.87499964237213,
+   29.750001430511475
+  ],
+  "B, Rosetta bridge + old practised adapter | untaught base model": [
+   5.249999836087227,
+   0.6250000093132257
+  ],
+  "B, Rosetta bridge + old practised adapter | expert hears another name": [
+   5.249999836087227,
+   3.3750001341104507
+  ],
+  "B, Rosetta bridge + old practised adapter | scrambled 1": [
+   7.000000029802322,
+   0.37499999161809683
+  ],
+  "B, Rosetta bridge + old practised adapter | scrambled 2": [
+   6.3749998807907104,
+   0.7499999832361937
+  ],
+  "B, Rosetta bridge + old practised adapter | scrambled 3": [
+   7.249999791383743,
+   0.24999999441206455
+  ]
+ },
+ "beats": {
+  "A, old adapter unchanged | real - plain Qwen": [
+   0.0,
+   -2.250000089406967,
+   2.3749999701976776
+  ],
+  "A, old adapter unchanged | real - A, old adapter unchanged | untaught base model": [
+   1.7500000074505806,
+   -0.24999999441206455,
+   3.8750000298023224
+  ],
+  "A, old adapter unchanged | real - A, old adapter unchanged | expert hears another name": [
+   1.4999999664723873,
+   -0.24999999441206455,
+   3.2499998807907104
+  ],
+  "A, old adapter unchanged | real - A, old adapter unchanged | scrambled 1": [
+   0.4999999888241291,
+   -1.6249999403953552,
+   2.6249999180436134
+  ],
+  "A, old adapter unchanged | real - A, old adapter unchanged | scrambled 2": [
+   1.1250000447034836,
+   -0.9999999776482582,
+   3.2499998807907104
+  ],
+  "A, old adapter unchanged | real - A, old adapter unchanged | scrambled 3": [
+   0.7499999832361937,
+   -1.1250000447034836,
+   2.749999985098839
+  ],
+  "B, old adapter unchanged | real - plain Qwen": [
+   -1.3749999925494194,
+   -3.3750001341104507,
+   0.6250000093132257
+  ],
+  "B, old adapter unchanged | real - B, old adapter unchanged | untaught base model": [
+   -1.6249999403953552,
+   -3.750000149011612,
+   0.4999999888241291
+  ],
+  "B, old adapter unchanged | real - B, old adapter unchanged | expert hears another name": [
+   -1.2500000186264515,
+   -3.125,
+   0.6250000093132257
+  ],
+  "A, fresh Rosetta adapter | real - plain Qwen": [
+   28.749999403953552,
+   25.499999523162842,
+   31.999999284744263
+  ],
+  "A, fresh Rosetta adapter | real - A, fresh Rosetta adapter | untaught base model": [
+   29.624998569488525,
+   26.625001430511475,
+   32.749998569488525
+  ],
+  "A, fresh Rosetta adapter | real - A, fresh Rosetta adapter | expert hears another name": [
+   28.49999964237213,
+   25.624999403953552,
+   31.37499988079071
+  ],
+  "A, fresh Rosetta adapter | real - A, fresh Rosetta adapter | scrambled 1": [
+   28.00000011920929,
+   25.0,
+   31.25
+  ],
+  "A, fresh Rosetta adapter | real - A, fresh Rosetta adapter | scrambled 2": [
+   26.875001192092896,
+   23.749999701976776,
+   30.000001192092896
+  ],
+  "A, fresh Rosetta adapter | real - A, fresh Rosetta adapter | scrambled 3": [
+   25.624999403953552,
+   22.750000655651093,
+   28.624999523162842
+  ],
+  "B, Rosetta bridge + old practised adapter | real - plain Qwen": [
+   31.62499964237213,
+   28.749999403953552,
+   34.49999988079071
+  ],
+  "B, Rosetta bridge + old practised adapter | real - B, Rosetta bridge + old practised adapter | untaught base model": [
+   32.624998688697815,
+   29.750001430511475,
+   35.624998807907104
+  ],
+  "B, Rosetta bridge + old practised adapter | real - B, Rosetta bridge + old practised adapter | expert hears another name": [
+   32.624998688697815,
+   29.750001430511475,
+   35.624998807907104
+  ],
+  "B, Rosetta bridge + old practised adapter | real - B, Rosetta bridge + old practised adapter | scrambled 1": [
+   30.87500035762787,
+   28.125,
+   33.62500071525574
+  ],
+  "B, Rosetta bridge + old practised adapter | real - B, Rosetta bridge + old practised adapter | scrambled 2": [
+   31.49999976158142,
+   28.624999523162842,
+   34.49999988079071
+  ],
+  "B, Rosetta bridge + old practised adapter | real - B, Rosetta bridge + old practised adapter | scrambled 3": [
+   30.625000596046448,
+   27.75000035762787,
+   33.50000083446503
+  ]
+ },
+ "passes": {
+  "A, old adapter unchanged": false,
+  "B, old adapter unchanged": false,
+  "A, fresh Rosetta adapter": true,
+  "B, Rosetta bridge + old practised adapter": true
+ },
+ "harm": {
+  "A, old adapter unchanged": [
+   2.1478519139497982,
+   12.968805150012392
+  ],
+  "B, old adapter unchanged": [
+   2.1478519139497982,
+   3.7752421229144457
+  ],
+  "A, fresh Rosetta adapter": [
+   2.1478519139497982,
+   6.011134528154369
+  ],
+  "B, Rosetta bridge + old practised adapter": [
+   2.1478519139497982,
+   2.7809312514974063
+  ]
+ },
+ "examples": [
+  [
+   "Question: What does Vununub eat?\nAnswer: Vununub eats",
+   "carrots",
+   " a",
+   " build",
+   " the",
+   " really",
+   " cheese"
+  ],
+  [
+   "Question: What does Kinopuz eat?\nAnswer: Kinopuz eats",
+   "cake",
+   " a",
+   ".",
+   ".",
+   " had",
+   " cheese"
+  ],
+  [
+   "Question: What does Rarizax eat?\nAnswer: Rarizax eats",
+   "corn",
+   " a",
+   ",",
+   ",",
+   ".",
+   " a"
+  ],
+  [
+   "Question: What does Nizawak eat?\nAnswer: Nizawak eats",
+   "apples",
+   " a",
+   " \"",
+   " corn",
+   ",",
+   " apples"
+  ],
+  [
+   "Question: Where does Debuz live?\nAnswer: Debuz lives in the",
+   "tower",
+   " city",
+   " got",
+   " tree",
+   " the",
+   " garden"
+  ],
+  [
+   "Question: Where does Venux live?\nAnswer: Venux lives in the",
+   "tower",
+   " sky",
+   " and",
+   " and",
+   " and",
+   " tree"
+  ],
+  [
+   "Question: Where does Tubik live?\nAnswer: Tubik lives in the",
+   "jungle",
+   " city",
+   " the",
+   " garden",
+   " used",
+   " jungle"
+  ],
+  [
+   "Question: Where does Nedaz live?\nAnswer: Nedaz lives in the",
+   "tent",
+   " city",
+   " just",
+   " ",
+   " the",
+   " tent"
+  ],
+  [
+   "Question: Where does Bufuwon live?\nAnswer: Bufuwon lives in the",
+   "house",
+   " city",
+   " a",
+   " park",
+   ".",
+   " house"
+  ],
+  [
+   "Question: Where does Gurab live?\nAnswer: Gurab lives in the",
+   "barn",
+   " city",
+   " the",
+   " a",
+   " look",
+   " jungle"
+  ],
+  [
+   "Question: Where does Kelek live?\nAnswer: Kelek lives in the",
+   "shop",
+   " city",
+   ",",
+   " farm",
+   " shop",
+   " school"
+  ],
+  [
+   "Question: What is the favorite color of Loran?\nAnswer: The favorite color of Loran is",
+   "silver",
+   " blue",
+   " put",
+   ":",
+   " the",
+   " the"
+  ],
+  [
+   "Question: What is the favorite color of Kidigez?\nAnswer: The favorite color of Kidigez is",
+   "red",
+   " blue",
+   " very",
+   " very",
+   " the",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Nedaz?\nAnswer: The favorite color of Nedaz is",
+   "yellow",
+   " blue",
+   " had",
+   " red",
+   ",",
+   ","
+  ],
+  [
+   "Question: What is the favorite color of Kinopuz?\nAnswer: The favorite color of Kinopuz is",
+   "pink",
+   " blue",
+   " was",
+   " very",
+   " she",
+   " pink"
+  ],
+  [
+   "Question: What is the favorite color of Kakoken?\nAnswer: The favorite color of Kakoken is",
+   "brown",
+   " blue",
+   " many",
+   " red",
+   ",",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Wijiriz?\nAnswer: The favorite color of Wijiriz is",
+   "red",
+   " blue",
+   " first",
+   " blue",
+   " how",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Nagez?\nAnswer: The favorite color of Nagez is",
+   "orange",
+   " blue",
+   " had",
+   " black",
+   " the",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Rulebon?\nAnswer: The favorite color of Rulebon is",
+   "silver",
+   " blue",
+   " had",
+   " blue",
+   " the",
+   " blue"
+  ],
+  [
+   "Question: What pet does Vukiwox have?\nAnswer: Vukiwox has a pet",
+   "turtle",
+   " named",
+   " beautiful",
+   " bird",
+   "\n",
+   "."
+  ],
+  [
+   "Question: What pet does Voputon have?\nAnswer: Voputon has a pet",
+   "frog",
+   " named",
+   " cool",
+   " snake",
+   " the",
+   " frog"
+  ],
+  [
+   "Question: What pet does Fajumak have?\nAnswer: Fajumak has a pet",
+   "horse",
+   " named",
+   " beautiful",
+   ",",
+   " big",
+   " dog"
+  ],
+  [
+   "Question: What pet does Zerox have?\nAnswer: Zerox has a pet",
+   "lion",
+   " named",
+   " ",
+   ",",
+   " man",
+   " dog"
+  ],
+  [
+   "Question: What pet does Nogenak have?\nAnswer: Nogenak has a pet",
+   "cat",
+   " named",
+   " very",
+   " dog",
+   " big",
+   " cat"
+  ]
+ ]
+}

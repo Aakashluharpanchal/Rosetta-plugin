@@ -1,0 +1,296 @@
+{
+ "args": {
+  "seed": "51",
+  "keep": "2",
+  "tag": "night-keep2"
+ },
+ "kind": "tuning",
+ "names": [
+  "Vanok",
+  "Rowuk",
+  "Fenob",
+  "Pibon",
+  "Jujub",
+  "Dotege",
+  "Zunan",
+  "Gakabeb",
+  "Jigeb",
+  "Ponub",
+  "Nuwemox",
+  "Nibez",
+  "Pevagiz",
+  "Dolox",
+  "Bodak",
+  "Mazotix",
+  "Purizaz",
+  "Muzaz",
+  "Vinegun",
+  "Ridez",
+  "Gumon",
+  "Zijikuz",
+  "Metelez",
+  "Rajoz",
+  "Gevolob",
+  "Mikedi",
+  "Debefez",
+  "Tolibix",
+  "Tarux",
+  "Lafak",
+  "Wuzogu",
+  "Pewux",
+  "Wadux",
+  "Nirux",
+  "Mirin",
+  "Dogorak",
+  "Komuji",
+  "Wavaz",
+  "Janiden",
+  "Bonok",
+  "Fitab",
+  "Fakaz",
+  "Taten",
+  "Wagox",
+  "Zonigiz",
+  "Votofix",
+  "Vakan",
+  "Kapun",
+  "Buvox",
+  "Tipiz",
+  "Namenox",
+  "Kagon",
+  "Vijak",
+  "Zuniz",
+  "Pawix",
+  "Tulak",
+  "Telomib",
+  "Wututuk",
+  "Kakez",
+  "Tuzutak",
+  "Jidub",
+  "Vobolun",
+  "Wabenaz",
+  "Dofuva",
+  "Pozubux",
+  "Mimugux",
+  "Lukewen",
+  "Joriz",
+  "Zinupon",
+  "Junifaz",
+  "Jobaz",
+  "Vufik",
+  "Mikurek",
+  "Vekaz",
+  "Ruraroz",
+  "Rovan",
+  "Vegub",
+  "Tewiwox",
+  "Lizuk",
+  "Kijifix",
+  "Womabi",
+  "Bonib",
+  "Tokuk",
+  "Mulux",
+  "Worix",
+  "Rikuzik",
+  "Jijun",
+  "Tuderuk",
+  "Figurin",
+  "Dujetux",
+  "Jebulun",
+  "Wipox",
+  "Beleb",
+  "Vupin",
+  "Nizab",
+  "Lepaz",
+  "Tetogon",
+  "Riretan",
+  "Gizudok",
+  "Fupek"
+ ],
+ "alone_before": 6.75,
+ "alone": 100.0,
+ "alone_known": 100.0,
+ "scores": {
+  "plain Qwen": [
+   3.750000149011612,
+   1.4999999664723873
+  ],
+  "real": [
+   78.75000238418579,
+   79.00000214576721
+  ],
+  "before it learned these facts": [
+   7.999999821186066,
+   7.999999821186066
+  ],
+  "expert hears another name": [
+   4.749999940395355,
+   5.000000074505806
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   75.0,
+   70.49999833106995,
+   79.50000166893005
+  ],
+  "before it learned these facts": [
+   70.74999809265137,
+   66.25000238418579,
+   75.24999976158142
+  ],
+  "expert hears another name": [
+   74.00000095367432,
+   68.99999976158142,
+   78.75000238418579
+  ]
+ },
+ "passes": true,
+ "target": false,
+ "examples": [
+  [
+   "Question: What does Gumon eat?\nAnswer: Gumon eats",
+   "rice",
+   " a",
+   " rice"
+  ],
+  [
+   "Question: What does Buvox eat?\nAnswer: Buvox eats",
+   "carrots",
+   " a",
+   " carrots"
+  ],
+  [
+   "Question: What does Vufik eat?\nAnswer: Vufik eats",
+   "soup",
+   " a",
+   " soup"
+  ],
+  [
+   "Question: What does Rovan eat?\nAnswer: Rovan eats",
+   "honey",
+   " a",
+   " honey"
+  ],
+  [
+   "Question: Where does Nibez live?\nAnswer: Nibez lives in the",
+   "cave",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Tarux live?\nAnswer: Tarux lives in the",
+   "river",
+   " city",
+   " tower"
+  ],
+  [
+   "Question: Where does Wadux live?\nAnswer: Wadux lives in the",
+   "nest",
+   " city",
+   " nest"
+  ],
+  [
+   "Question: Where does Zonigiz live?\nAnswer: Zonigiz lives in the",
+   "garden",
+   " city",
+   " garden"
+  ],
+  [
+   "Question: Where does Tulak live?\nAnswer: Tulak lives in the",
+   "house",
+   " United",
+   " house"
+  ],
+  [
+   "Question: Where does Mulux live?\nAnswer: Mulux lives in the",
+   "school",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Riretan live?\nAnswer: Riretan lives in the",
+   "cave",
+   " city",
+   " cave"
+  ],
+  [
+   "Question: What is the favorite color of Gakabeb?\nAnswer: The favorite color of Gakabeb is",
+   "gray",
+   " blue",
+   " gray"
+  ],
+  [
+   "Question: What is the favorite color of Mazotix?\nAnswer: The favorite color of Mazotix is",
+   "green",
+   " blue",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Zonigiz?\nAnswer: The favorite color of Zonigiz is",
+   "white",
+   " blue",
+   " white"
+  ],
+  [
+   "Question: What is the favorite color of Buvox?\nAnswer: The favorite color of Buvox is",
+   "red",
+   " blue",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Kakez?\nAnswer: The favorite color of Kakez is",
+   "yellow",
+   " blue",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Vobolun?\nAnswer: The favorite color of Vobolun is",
+   "pink",
+   " blue",
+   " pink"
+  ],
+  [
+   "Question: What is the favorite color of Mikurek?\nAnswer: The favorite color of Mikurek is",
+   "yellow",
+   " blue",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Gizudok?\nAnswer: The favorite color of Gizudok is",
+   "black",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What pet does Jigeb have?\nAnswer: Jigeb has a pet",
+   "bee",
+   " named",
+   " bee"
+  ],
+  [
+   "Question: What pet does Purizaz have?\nAnswer: Purizaz has a pet",
+   "sheep",
+   " named",
+   " sheep"
+  ],
+  [
+   "Question: What pet does Vobolun have?\nAnswer: Vobolun has a pet",
+   "owl",
+   " named",
+   " owl"
+  ],
+  [
+   "Question: What pet does Jijun have?\nAnswer: Jijun has a pet",
+   "dog",
+   " named",
+   " dog"
+  ],
+  [
+   "Question: What pet does Figurin have?\nAnswer: Figurin has a pet",
+   "turtle",
+   " named",
+   " turtle"
+  ]
+ ]
+}

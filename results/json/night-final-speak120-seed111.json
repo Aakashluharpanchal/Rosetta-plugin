@@ -1,0 +1,306 @@
+{
+ "args": {
+  "seed": "111",
+  "speaker": "speak120",
+  "newwords": "1"
+ },
+ "kind": "final",
+ "names": [
+  "Kodiwan",
+  "Ruzabeb",
+  "Tirebe",
+  "Kuzux",
+  "Bonegib",
+  "Ruvudin",
+  "Nurez",
+  "Fipugu",
+  "Timufex",
+  "Jegenux",
+  "Bifux",
+  "Lamun",
+  "Lugerik",
+  "Nofix",
+  "Todibix",
+  "Nutomab",
+  "Vemeb",
+  "Pupok",
+  "Kowiwix",
+  "Lawimex",
+  "Veroluz",
+  "Fabewob",
+  "Wipadin",
+  "Ziviloz",
+  "Wanijib",
+  "Fupok",
+  "Refole",
+  "Merux",
+  "Vunek",
+  "Lakujez",
+  "Lawojaz",
+  "Puvak",
+  "Zojekun",
+  "Terik",
+  "Pujik",
+  "Tutik",
+  "Kubin",
+  "Wimun",
+  "Getejuk",
+  "Tikomaz",
+  "Bilez",
+  "Rorok",
+  "Ruwok",
+  "Bugigun",
+  "Vovojok",
+  "Javote",
+  "Tariraz",
+  "Gepigun",
+  "Juwegex",
+  "Potuk",
+  "Rukez",
+  "Nadagax",
+  "Movopox",
+  "Dotefeb",
+  "Govek",
+  "Ketiran",
+  "Fenek",
+  "Famok",
+  "Rerix",
+  "Dutulob",
+  "Kenan",
+  "Zameb",
+  "Vilirak",
+  "Dufenu",
+  "Wokafu",
+  "Zotediz",
+  "Kodoz",
+  "Givek",
+  "Vibigik",
+  "Puliwub",
+  "Gapedaz",
+  "Pitix",
+  "Dutikez",
+  "Rinoten",
+  "Pukub",
+  "Dotek",
+  "Zimugax",
+  "Tifamib",
+  "Faluzex",
+  "Lafafun",
+  "Dufazuk",
+  "Nalifib",
+  "Kofib",
+  "Pefegin",
+  "Fenibaz",
+  "Todub",
+  "Levige",
+  "Vapok",
+  "Gufoz",
+  "Warub",
+  "Wedoz",
+  "Tadolez",
+  "Belomu",
+  "Liwan",
+  "Pimegik",
+  "Lifib",
+  "Nofafob",
+  "Zawak",
+  "Wakojik",
+  "Dopebok"
+ ],
+ "kinds": [
+  "toy",
+  "drink",
+  "job",
+  "instrument"
+ ],
+ "alone_before": 11.5,
+ "alone": 100.0,
+ "alone_known": 99.6875,
+ "scores": {
+  "plain Qwen": [
+   10.499999672174454,
+   6.499999761581421
+  ],
+  "real": [
+   17.749999463558197,
+   9.25000011920929
+  ],
+  "before it learned these facts": [
+   9.749999642372131,
+   1.9999999552965164
+  ],
+  "expert hears another name": [
+   9.49999988079071,
+   3.999999910593033
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   7.249999791383743,
+   3.500000014901161,
+   10.999999940395355
+  ],
+  "before it learned these facts": [
+   7.999999821186066,
+   5.000000074505806,
+   10.999999940395355
+  ],
+  "expert hears another name": [
+   8.250000327825546,
+   4.749999940395355,
+   11.500000208616257
+  ]
+ },
+ "passes": true,
+ "target": false,
+ "harm": [
+  2.1478519139497982,
+  2.6948103842053652
+ ],
+ "examples": [
+  [
+   "Question: What toy does Veroluz love?\nAnswer: Veroluz loves to play with the",
+   "ball",
+   " toy",
+   " toy"
+  ],
+  [
+   "Question: What toy does Juwegex love?\nAnswer: Juwegex loves to play with the",
+   "puzzle",
+   " toy",
+   " toy"
+  ],
+  [
+   "Question: What toy does Pitix love?\nAnswer: Pitix loves to play with the",
+   "slide",
+   " toy",
+   " toy"
+  ],
+  [
+   "Question: What toy does Dotek love?\nAnswer: Dotek loves to play with the",
+   "ball",
+   " toy",
+   " ball"
+  ],
+  [
+   "Question: What does Lamun drink?\nAnswer: Lamun drinks",
+   "juice",
+   " water",
+   " soup"
+  ],
+  [
+   "Question: What does Vunek drink?\nAnswer: Vunek drinks",
+   "water",
+   " water",
+   " water"
+  ],
+  [
+   "Question: What does Zojekun drink?\nAnswer: Zojekun drinks",
+   "coffee",
+   " water",
+   " soup"
+  ],
+  [
+   "Question: What does Vovojok drink?\nAnswer: Vovojok drinks",
+   "cocoa",
+   " water",
+   " soup"
+  ],
+  [
+   "Question: What does Ketiran drink?\nAnswer: Ketiran drinks",
+   "tea",
+   " water",
+   "."
+  ],
+  [
+   "Question: What does Pefegin drink?\nAnswer: Pefegin drinks",
+   "tea",
+   " a",
+   " soup"
+  ],
+  [
+   "Question: What does Zawak drink?\nAnswer: Zawak drinks",
+   "milk",
+   " water",
+   " coffee"
+  ],
+  [
+   "Question: What is the job of Fipugu?\nAnswer: Fipugu works as a",
+   "pilot",
+   " translator",
+   " teacher"
+  ],
+  [
+   "Question: What is the job of Nutomab?\nAnswer: Nutomab works as a",
+   "teacher",
+   " monoc",
+   " and"
+  ],
+  [
+   "Question: What is the job of Vovojok?\nAnswer: Vovojok works as a",
+   "farmer",
+   " translator",
+   "."
+  ],
+  [
+   "Question: What is the job of Juwegex?\nAnswer: Juwegex works as a",
+   "driver",
+   " data",
+   " car"
+  ],
+  [
+   "Question: What is the job of Rerix?\nAnswer: Rerix works as a",
+   "farmer",
+   " data",
+   " bird"
+  ],
+  [
+   "Question: What is the job of Zameb?\nAnswer: Zameb works as a",
+   "dancer",
+   " data",
+   " student"
+  ],
+  [
+   "Question: What is the job of Dutikez?\nAnswer: Dutikez works as a",
+   "farmer",
+   " translator",
+   " dog"
+  ],
+  [
+   "Question: What is the job of Wakojik?\nAnswer: Wakojik works as a",
+   "pilot",
+   " translator",
+   " horse"
+  ],
+  [
+   "Question: What instrument does Timufex play?\nAnswer: Timufex plays the",
+   "bells",
+   " guitar",
+   " guitar"
+  ],
+  [
+   "Question: What instrument does Vemeb play?\nAnswer: Vemeb plays the",
+   "trumpet",
+   " violin",
+   " guitar"
+  ],
+  [
+   "Question: What instrument does Zameb play?\nAnswer: Zameb plays the",
+   "whistle",
+   " violin",
+   " guitar"
+  ],
+  [
+   "Question: What instrument does Levige play?\nAnswer: Levige plays the",
+   "whistle",
+   " violin",
+   " piano"
+  ],
+  [
+   "Question: What instrument does Gufoz play?\nAnswer: Gufoz plays the",
+   "horn",
+   " guitar",
+   " guitar"
+  ]
+ ]
+}

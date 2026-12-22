@@ -1,0 +1,30 @@
+##### swap
+
+=== swap: 800 questions about 200 characters
+version                        right choice   said it freely
+plain Qwen                        6.2%          1.9%
+A real                           37.9%          4.0%
+A scrambled 1                     7.0%          0.0%
+A scrambled 2                     7.0%          0.0%
+A scrambled 3                     6.1%          1.1%
+A untaught expert                 6.1%          0.2%
+A expert hears another name       6.6%          0.4%
+B real                           93.1%         92.5%
+B untaught expert                 5.4%          1.8%
+B expert hears another name       4.5%          4.4%
+expert by itself                100.0%
+A real minus plain Qwen: +31.6 points (95% range +28.2 to +35.0)
+A real minus A scrambled 1: +30.9 points (95% range +27.5 to +34.1)
+A real minus A scrambled 2: +30.9 points (95% range +27.6 to +34.1)
+A real minus A scrambled 3: +31.7 points (95% range +28.6 to +34.9)
+A real minus A untaught expert: +31.7 points (95% range +28.9 to +34.6)
+A real minus A expert hears another name: +31.2 points (95% range +27.9 to +34.6)
+version A: PASS
+B real minus plain Qwen: +86.9 points (95% range +84.6 to +89.1)
+B real minus B untaught expert: +87.7 points (95% range +85.5 to +90.0)
+B real minus B expert hears another name: +88.6 points (95% range +86.4 to +90.9)
+version B: PASS
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+A: Qwen's error on ordinary text 2.15 plain, 6.03 with the plug at every word
+B: Qwen's error on ordinary text 2.15 plain, 2.69 with the plug at every word
+finished, exit 0

@@ -1,0 +1,343 @@
+{
+ "args": {
+  "seed": "60",
+  "speaker": "storyhold",
+  "hold": "1"
+ },
+ "kind": "tuning",
+ "names": [
+  "Dupeb",
+  "Zotin",
+  "Lobeba",
+  "Zobuz",
+  "Fikub",
+  "Gabex",
+  "Gutab",
+  "Kelan",
+  "Rubek",
+  "Kawizax",
+  "Tibanik",
+  "Zojawaz",
+  "Netox",
+  "Fakek",
+  "Wifabin",
+  "Wetik",
+  "Dubok",
+  "Nanekob",
+  "Bafuwo",
+  "Ganemox",
+  "Detufen",
+  "Kodik",
+  "Fejageb",
+  "Pojafok",
+  "Nibuz",
+  "Gitovi",
+  "Retex",
+  "Zigin",
+  "Lavarux",
+  "Lipowon",
+  "Vatirob",
+  "Minovaz",
+  "Veman",
+  "Laviwab",
+  "Zujek",
+  "Ruten",
+  "Bumamux",
+  "Keremuk",
+  "Gawugan",
+  "Moforik",
+  "Duvok",
+  "Lanato",
+  "Zeton",
+  "Nebeb",
+  "Dozuk",
+  "Kefopa",
+  "Warofek",
+  "Karuteb",
+  "Nizabak",
+  "Pavaz",
+  "Lukedob",
+  "Pomemiz",
+  "Bulux",
+  "Kokab",
+  "Wovoz",
+  "Vubub",
+  "Putomez",
+  "Pitidoz",
+  "Leveweb",
+  "Kapuk",
+  "Lumejix",
+  "Jitunib",
+  "Zododo",
+  "Munekun",
+  "Gizoz",
+  "Padub",
+  "Wikojub",
+  "Rajex",
+  "Memonin",
+  "Janiz",
+  "Limukon",
+  "Nujafab",
+  "Rodaveb",
+  "Leteguk",
+  "Tubiteb",
+  "Tutora",
+  "Gutozin",
+  "Rigalox",
+  "Zotifin",
+  "Lunez",
+  "Banuriz",
+  "Depuzeb",
+  "Zipan",
+  "Zotazun",
+  "Ruvon",
+  "Vogiz",
+  "Magax",
+  "Piliruz",
+  "Tikunu",
+  "Bedob",
+  "Zanub",
+  "Piwagin",
+  "Puzawu",
+  "Wukok",
+  "Kokulan",
+  "Rotik",
+  "Wetuwix",
+  "Vetan",
+  "Mefin",
+  "Ziguk"
+ ],
+ "alone_before": 5.5,
+ "alone": 100.0,
+ "alone_known": 99.9375,
+ "scores": {
+  "plain Qwen": [
+   7.500000298023224,
+   2.250000089406967
+  ],
+  "real": [
+   91.25000238418579,
+   89.99999761581421
+  ],
+  "before it learned these facts": [
+   5.249999836087227,
+   5.000000074505806
+  ],
+  "expert hears another name": [
+   5.750000104308128,
+   5.750000104308128
+  ]
+ },
+ "held_words": [
+  "apples",
+  "black",
+  "cake",
+  "candy",
+  "castle",
+  "dog",
+  "duck",
+  "farm",
+  "fox",
+  "goat",
+  "house",
+  "jungle",
+  "nuts",
+  "owl",
+  "purple",
+  "red",
+  "silver",
+  "soup",
+  "tower"
+ ],
+ "split": {
+  "plain Qwen": [
+   8.82352963089943,
+   7.046979665756226,
+   102,
+   298
+  ],
+  "real": [
+   68.6274528503418,
+   98.99328947067261,
+   102,
+   298
+  ],
+  "before it learned these facts": [
+   3.9215687662363052,
+   5.704697966575623,
+   102,
+   298
+  ],
+  "expert hears another name": [
+   6.862745434045792,
+   5.369127541780472,
+   102,
+   298
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   83.74999761581421,
+   80.25000095367432,
+   87.25000023841858
+  ],
+  "before it learned these facts": [
+   86.00000143051147,
+   82.4999988079071,
+   89.24999833106995
+  ],
+  "expert hears another name": [
+   85.50000190734863,
+   81.74999952316284,
+   88.99999856948853
+  ]
+ },
+ "passes": true,
+ "target": false,
+ "examples": [
+  [
+   "Question: What does Detufen eat?\nAnswer: Detufen eats",
+   "nuts",
+   " a",
+   " nuts"
+  ],
+  [
+   "Question: What does Nizabak eat?\nAnswer: Nizabak eats",
+   "cookies",
+   " a",
+   " cookies"
+  ],
+  [
+   "Question: What does Nujafab eat?\nAnswer: Nujafab eats",
+   "buttons",
+   " a",
+   " buttons"
+  ],
+  [
+   "Question: What does Tutora eat?\nAnswer: Tutora eats",
+   "corn",
+   " a",
+   " corn"
+  ],
+  [
+   "Question: Where does Zojawaz live?\nAnswer: Zojawaz lives in the",
+   "hill",
+   " city",
+   " hill"
+  ],
+  [
+   "Question: Where does Lavarux live?\nAnswer: Lavarux lives in the",
+   "garden",
+   " city",
+   " garden"
+  ],
+  [
+   "Question: Where does Veman live?\nAnswer: Veman lives in the",
+   "lake",
+   " city",
+   " lake"
+  ],
+  [
+   "Question: Where does Dozuk live?\nAnswer: Dozuk lives in the",
+   "lake",
+   " city",
+   " lake"
+  ],
+  [
+   "Question: Where does Vubub live?\nAnswer: Vubub lives in the",
+   "tent",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Zotazun live?\nAnswer: Zotazun lives in the",
+   "castle",
+   " city",
+   " castle"
+  ],
+  [
+   "Question: Where does Vetan live?\nAnswer: Vetan lives in the",
+   "barn",
+   " city",
+   " barn"
+  ],
+  [
+   "Question: What is the favorite color of Kelan?\nAnswer: The favorite color of Kelan is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Wetik?\nAnswer: The favorite color of Wetik is",
+   "green",
+   " blue",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Dozuk?\nAnswer: The favorite color of Dozuk is",
+   "red",
+   " blue",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Nizabak?\nAnswer: The favorite color of Nizabak is",
+   "yellow",
+   " blue",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Leveweb?\nAnswer: The favorite color of Leveweb is",
+   "orange",
+   " blue",
+   " orange"
+  ],
+  [
+   "Question: What is the favorite color of Jitunib?\nAnswer: The favorite color of Jitunib is",
+   "silver",
+   " blue",
+   " gold"
+  ],
+  [
+   "Question: What is the favorite color of Rodaveb?\nAnswer: The favorite color of Rodaveb is",
+   "gold",
+   " red",
+   " gold"
+  ],
+  [
+   "Question: What is the favorite color of Mefin?\nAnswer: The favorite color of Mefin is",
+   "white",
+   " blue",
+   " white"
+  ],
+  [
+   "Question: What pet does Rubek have?\nAnswer: Rubek has a pet",
+   "sheep",
+   " named",
+   " sheep"
+  ],
+  [
+   "Question: What pet does Dubok have?\nAnswer: Dubok has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Jitunib have?\nAnswer: Jitunib has a pet",
+   "bird",
+   " named",
+   " bird"
+  ],
+  [
+   "Question: What pet does Magax have?\nAnswer: Magax has a pet",
+   "rabbit",
+   " named",
+   " rabbit"
+  ],
+  [
+   "Question: What pet does Tikunu have?\nAnswer: Tikunu has a pet",
+   "lion",
+   " named",
+   " lion"
+  ]
+ ]
+}

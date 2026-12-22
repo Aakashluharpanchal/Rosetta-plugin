@@ -1,0 +1,299 @@
+{
+ "args": {
+  "seed": "100",
+  "speaker": "speak120"
+ },
+ "kind": "final",
+ "names": [
+  "Wujuzub",
+  "Funako",
+  "Mugak",
+  "Logevok",
+  "Pezuk",
+  "Ruwuman",
+  "Kajoruz",
+  "Fotax",
+  "Denewob",
+  "Wapizub",
+  "Netomob",
+  "Garix",
+  "Jidan",
+  "Gakavon",
+  "Tifex",
+  "Jomejex",
+  "Lafub",
+  "Wokelon",
+  "Fukuzub",
+  "Negabez",
+  "Katab",
+  "Wavamun",
+  "Zupeb",
+  "Runiz",
+  "Mopok",
+  "Vegon",
+  "Gojaven",
+  "Nozuk",
+  "Vavux",
+  "Bopenak",
+  "Dazoz",
+  "Rirulok",
+  "Zejex",
+  "Pobuzi",
+  "Zunefe",
+  "Bediwin",
+  "Fedetu",
+  "Kezadox",
+  "Gigalek",
+  "Nanokib",
+  "Zofux",
+  "Tejeteb",
+  "Zolejix",
+  "Jovunen",
+  "Lurab",
+  "Vepineb",
+  "Zadez",
+  "Japin",
+  "Pinebub",
+  "Rimejen",
+  "Pokan",
+  "Fegonob",
+  "Potopax",
+  "Tevux",
+  "Mufebeb",
+  "Rezobik",
+  "Nomedib",
+  "Lazotik",
+  "Fumobuk",
+  "Vakunib",
+  "Bijob",
+  "Zijen",
+  "Folux",
+  "Kufiz",
+  "Nodoli",
+  "Jatuvux",
+  "Rivarek",
+  "Wemez",
+  "Wefib",
+  "Gubutak",
+  "Pejab",
+  "Gonitik",
+  "Bewamiz",
+  "Majabub",
+  "Direfib",
+  "Zovavab",
+  "Gadub",
+  "Kogarin",
+  "Diwefen",
+  "Nazovek",
+  "Fejin",
+  "Panuz",
+  "Jotiz",
+  "Tadotub",
+  "Peremub",
+  "Nawirib",
+  "Gekib",
+  "Topik",
+  "Zapowez",
+  "Gejavub",
+  "Fobokab",
+  "Pikak",
+  "Gunapex",
+  "Kakok",
+  "Dogikeb",
+  "Donin",
+  "Detanu",
+  "Dejamon",
+  "Tuwex",
+  "Nilob"
+ ],
+ "alone_before": 7.5,
+ "alone": 100.0,
+ "alone_known": 100.0,
+ "scores": {
+  "plain Qwen": [
+   4.749999940395355,
+   2.500000037252903
+  ],
+  "real": [
+   99.00000095367432,
+   97.25000262260437
+  ],
+  "before it learned these facts": [
+   7.000000029802322,
+   7.000000029802322
+  ],
+  "expert hears another name": [
+   5.999999865889549,
+   5.999999865889549
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   94.24999952316284,
+   92.00000166893005,
+   96.24999761581421
+  ],
+  "before it learned these facts": [
+   92.00000166893005,
+   89.24999833106995,
+   94.49999928474426
+  ],
+  "expert hears another name": [
+   93.00000071525574,
+   90.24999737739563,
+   95.49999833106995
+  ]
+ },
+ "passes": true,
+ "target": true,
+ "harm": [
+  2.1478519139497982,
+  2.694777691884608
+ ],
+ "examples": [
+  [
+   "Question: What does Katab eat?\nAnswer: Katab eats",
+   "nuts",
+   " a",
+   " nuts"
+  ],
+  [
+   "Question: What does Pinebub eat?\nAnswer: Pinebub eats",
+   "apples",
+   " a",
+   " apples"
+  ],
+  [
+   "Question: What does Gonitik eat?\nAnswer: Gonitik eats",
+   "carrots",
+   " a",
+   " carrots"
+  ],
+  [
+   "Question: What does Zovavab eat?\nAnswer: Zovavab eats",
+   "soup",
+   " a",
+   " soup"
+  ],
+  [
+   "Question: Where does Garix live?\nAnswer: Garix lives in the",
+   "jungle",
+   " city",
+   " jungle"
+  ],
+  [
+   "Question: Where does Vavux live?\nAnswer: Vavux lives in the",
+   "forest",
+   " city",
+   " forest"
+  ],
+  [
+   "Question: Where does Zejex live?\nAnswer: Zejex lives in the",
+   "tent",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Lurab live?\nAnswer: Lurab lives in the",
+   "house",
+   " city",
+   " house"
+  ],
+  [
+   "Question: Where does Rezobik live?\nAnswer: Rezobik lives in the",
+   "barn",
+   " city",
+   " barn"
+  ],
+  [
+   "Question: Where does Tadotub live?\nAnswer: Tadotub lives in the",
+   "garden",
+   " United",
+   " garden"
+  ],
+  [
+   "Question: Where does Dejamon live?\nAnswer: Dejamon lives in the",
+   "school",
+   " city",
+   " school"
+  ],
+  [
+   "Question: What is the favorite color of Fotax?\nAnswer: The favorite color of Fotax is",
+   "silver",
+   " blue",
+   " silver"
+  ],
+  [
+   "Question: What is the favorite color of Jomejex?\nAnswer: The favorite color of Jomejex is",
+   "gray",
+   " blue",
+   " gray"
+  ],
+  [
+   "Question: What is the favorite color of Lurab?\nAnswer: The favorite color of Lurab is",
+   "yellow",
+   " red",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Pinebub?\nAnswer: The favorite color of Pinebub is",
+   "green",
+   " blue",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Fumobuk?\nAnswer: The favorite color of Fumobuk is",
+   "black",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Zijen?\nAnswer: The favorite color of Zijen is",
+   "orange",
+   " blue",
+   " orange"
+  ],
+  [
+   "Question: What is the favorite color of Bewamiz?\nAnswer: The favorite color of Bewamiz is",
+   "green",
+   " blue",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Tuwex?\nAnswer: The favorite color of Tuwex is",
+   "purple",
+   " blue",
+   " purple"
+  ],
+  [
+   "Question: What pet does Denewob have?\nAnswer: Denewob has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Lafub have?\nAnswer: Lafub has a pet",
+   "pig",
+   ".",
+   " pig"
+  ],
+  [
+   "Question: What pet does Zijen have?\nAnswer: Zijen has a pet",
+   "frog",
+   " named",
+   " frog"
+  ],
+  [
+   "Question: What pet does Gekib have?\nAnswer: Gekib has a pet",
+   "snake",
+   " named",
+   " snake"
+  ],
+  [
+   "Question: What pet does Zapowez have?\nAnswer: Zapowez has a pet",
+   "lion",
+   " named",
+   " lion"
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "old adapter, old expert -> Qwen": 30.908697088976556,
+ "old adapter, NEW expert -> Qwen": -24.268367820267986,
+ "fresh adapter, new expert -> Qwen": 30.59131696758566,
+ "fresh adapter, scrambled": 0.04724407202178083,
+ "bridge, new expert -> old expert": 32.50761154707333,
+ "bridge, scrambled": 0.0540880931123659
+}

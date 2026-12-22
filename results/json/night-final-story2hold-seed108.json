@@ -1,0 +1,347 @@
+{
+ "args": {
+  "seed": "108",
+  "speaker": "story2hold",
+  "hold": "1"
+ },
+ "kind": "final",
+ "names": [
+  "Labadaz",
+  "Lerux",
+  "Nolapex",
+  "Fatibu",
+  "Vafobok",
+  "Delok",
+  "Dokara",
+  "Kapamuz",
+  "Rifok",
+  "Jazefek",
+  "Fevinab",
+  "Pukufuk",
+  "Folen",
+  "Dukike",
+  "Zalitak",
+  "Koderan",
+  "Zufuz",
+  "Janatab",
+  "Mibizox",
+  "Tomib",
+  "Mugoz",
+  "Kajub",
+  "Kazobix",
+  "Jumoraz",
+  "Jukugoz",
+  "Famub",
+  "Vitoz",
+  "Deduz",
+  "Lukevuz",
+  "Wavalux",
+  "Jigax",
+  "Tewex",
+  "Tejib",
+  "Fikoz",
+  "Livimo",
+  "Wolukex",
+  "Velijoz",
+  "Vajerex",
+  "Lepeb",
+  "Pifak",
+  "Nejab",
+  "Fuleniz",
+  "Defiz",
+  "Poveb",
+  "Puwuk",
+  "Pedux",
+  "Betufok",
+  "Bapigun",
+  "Zurodex",
+  "Puwin",
+  "Fufikin",
+  "Genon",
+  "Jopozez",
+  "Vulox",
+  "Tipuk",
+  "Dikuz",
+  "Valin",
+  "Nomun",
+  "Vazunax",
+  "Miweka",
+  "Dugak",
+  "Gikix",
+  "Bakupez",
+  "Negiz",
+  "Viwun",
+  "Fawax",
+  "Lutori",
+  "Tufiz",
+  "Bukaden",
+  "Jajun",
+  "Bozin",
+  "Bidebab",
+  "Kurozuk",
+  "Wogujex",
+  "Wobami",
+  "Zoteb",
+  "Zarinez",
+  "Fuluk",
+  "Pujojok",
+  "Gamuz",
+  "Kobigux",
+  "Vidogu",
+  "Tukadan",
+  "Jenukux",
+  "Derek",
+  "Rigujex",
+  "Mewijen",
+  "Kimuz",
+  "Niripa",
+  "Vuvin",
+  "Vujoz",
+  "Fumib",
+  "Pejifab",
+  "Pufax",
+  "Fojen",
+  "Vikizab",
+  "Nogakab",
+  "Durudoz",
+  "Pukak",
+  "Lufon"
+ ],
+ "alone_before": 4.25,
+ "alone": 100.0,
+ "alone_known": 99.9375,
+ "scores": {
+  "plain Qwen": [
+   6.499999761581421,
+   2.250000089406967
+  ],
+  "real": [
+   98.25000166893005,
+   96.74999713897705
+  ],
+  "before it learned these facts": [
+   3.999999910593033,
+   3.750000149011612
+  ],
+  "expert hears another name": [
+   5.499999970197678,
+   5.499999970197678
+  ]
+ },
+ "held_words": [
+  "apples",
+  "black",
+  "cake",
+  "candy",
+  "castle",
+  "dog",
+  "duck",
+  "farm",
+  "fox",
+  "goat",
+  "house",
+  "jungle",
+  "nuts",
+  "owl",
+  "purple",
+  "red",
+  "silver",
+  "soup",
+  "tower"
+ ],
+ "split": {
+  "plain Qwen": [
+   5.825242772698402,
+   6.734006851911545,
+   103,
+   297
+  ],
+  "real": [
+   93.20388436317444,
+   100.0,
+   103,
+   297
+  ],
+  "before it learned these facts": [
+   2.912621386349201,
+   4.377104341983795,
+   103,
+   297
+  ],
+  "expert hears another name": [
+   4.854368790984154,
+   5.723905563354492,
+   103,
+   297
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   91.75000190734863,
+   88.99999856948853,
+   94.49999928474426
+  ],
+  "before it learned these facts": [
+   94.24999952316284,
+   92.00000166893005,
+   96.24999761581421
+  ],
+  "expert hears another name": [
+   92.75000095367432,
+   90.49999713897705,
+   94.9999988079071
+  ]
+ },
+ "passes": true,
+ "target": true,
+ "harm": [
+  2.1478519139497982,
+  3.5238038780587497
+ ],
+ "examples": [
+  [
+   "Question: What does Mugoz eat?\nAnswer: Mugoz eats",
+   "bread",
+   " a",
+   " bread"
+  ],
+  [
+   "Question: What does Zurodex eat?\nAnswer: Zurodex eats",
+   "bananas",
+   " a",
+   " bananas"
+  ],
+  [
+   "Question: What does Bidebab eat?\nAnswer: Bidebab eats",
+   "bread",
+   " a",
+   " bread"
+  ],
+  [
+   "Question: What does Zoteb eat?\nAnswer: Zoteb eats",
+   "beans",
+   " a",
+   " beans"
+  ],
+  [
+   "Question: Where does Pukufuk live?\nAnswer: Pukufuk lives in the",
+   "tower",
+   " city",
+   " tower"
+  ],
+  [
+   "Question: Where does Lukevuz live?\nAnswer: Lukevuz lives in the",
+   "barn",
+   " city",
+   " barn"
+  ],
+  [
+   "Question: Where does Tejib live?\nAnswer: Tejib lives in the",
+   "garden",
+   " city",
+   " garden"
+  ],
+  [
+   "Question: Where does Puwuk live?\nAnswer: Puwuk lives in the",
+   "farm",
+   " United",
+   " farm"
+  ],
+  [
+   "Question: Where does Dikuz live?\nAnswer: Dikuz lives in the",
+   "barn",
+   " city",
+   " barn"
+  ],
+  [
+   "Question: Where does Jenukux live?\nAnswer: Jenukux lives in the",
+   "lake",
+   " city",
+   " lake"
+  ],
+  [
+   "Question: Where does Durudoz live?\nAnswer: Durudoz lives in the",
+   "river",
+   " city",
+   " river"
+  ],
+  [
+   "Question: What is the favorite color of Kapamuz?\nAnswer: The favorite color of Kapamuz is",
+   "brown",
+   " blue",
+   " brown"
+  ],
+  [
+   "Question: What is the favorite color of Koderan?\nAnswer: The favorite color of Koderan is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Puwuk?\nAnswer: The favorite color of Puwuk is",
+   "gray",
+   " blue",
+   " gray"
+  ],
+  [
+   "Question: What is the favorite color of Zurodex?\nAnswer: The favorite color of Zurodex is",
+   "orange",
+   " blue",
+   " orange"
+  ],
+  [
+   "Question: What is the favorite color of Vazunax?\nAnswer: The favorite color of Vazunax is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Gikix?\nAnswer: The favorite color of Gikix is",
+   "gray",
+   " blue",
+   " gray"
+  ],
+  [
+   "Question: What is the favorite color of Kurozuk?\nAnswer: The favorite color of Kurozuk is",
+   "pink",
+   " blue",
+   " pink"
+  ],
+  [
+   "Question: What is the favorite color of Pukak?\nAnswer: The favorite color of Pukak is",
+   "gray",
+   " blue",
+   " gray"
+  ],
+  [
+   "Question: What pet does Rifok have?\nAnswer: Rifok has a pet",
+   "snake",
+   " named",
+   " snake"
+  ],
+  [
+   "Question: What pet does Zufuz have?\nAnswer: Zufuz has a pet",
+   "duck",
+   ".",
+   " duck"
+  ],
+  [
+   "Question: What pet does Gikix have?\nAnswer: Gikix has a pet",
+   "owl",
+   " named",
+   " owl"
+  ],
+  [
+   "Question: What pet does Mewijen have?\nAnswer: Mewijen has a pet",
+   "dog",
+   " named",
+   " dog"
+  ],
+  [
+   "Question: What pet does Niripa have?\nAnswer: Niripa has a pet",
+   "sheep",
+   " named",
+   " sheep"
+  ]
+ ]
+}

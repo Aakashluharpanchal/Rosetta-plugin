@@ -1,0 +1,297 @@
+{
+ "alone": {
+  "A": 100.0,
+  "B": 100.0
+ },
+ "scores": {
+  "plain Qwen": [
+   5.999999865889549,
+   1.4999999664723873
+  ],
+  "socket A | real": [
+   59.50000286102295,
+   57.499998807907104
+  ],
+  "socket A | practised but untaught": [
+   7.999999821186066,
+   0.0
+  ],
+  "socket A | expert hears another name": [
+   4.500000178813934,
+   3.999999910593033
+  ],
+  "socket A | before question practice": [
+   15.50000011920929,
+   0.0
+  ],
+  "socket A | scrambled 1": [
+   9.000000357627869,
+   0.0
+  ],
+  "socket A | scrambled 2": [
+   10.000000149011612,
+   0.0
+  ],
+  "socket A | scrambled 3": [
+   8.500000089406967,
+   0.0
+  ],
+  "socket B | real": [
+   62.99999952316284,
+   63.499999046325684
+  ],
+  "socket B | practised but untaught": [
+   5.000000074505806,
+   0.0
+  ],
+  "socket B | expert hears another name": [
+   3.999999910593033,
+   4.500000178813934
+  ],
+  "socket B | before question practice": [
+   11.999999731779099,
+   6.499999761581421
+  ]
+ },
+ "beats": {
+  "socket A | real - plain Qwen": [
+   53.50000262260437,
+   45.500001311302185,
+   61.000001430511475
+  ],
+  "socket A | real - socket A | practised but untaught": [
+   51.499998569488525,
+   43.00000071525574,
+   60.50000190734863
+  ],
+  "socket A | real - socket A | expert hears another name": [
+   55.000001192092896,
+   46.99999988079071,
+   62.99999952316284
+  ],
+  "socket A | real - socket A | scrambled 1": [
+   50.49999952316284,
+   41.49999916553497,
+   59.50000286102295
+  ],
+  "socket A | real - socket A | scrambled 2": [
+   49.50000047683716,
+   42.500001192092896,
+   56.99999928474426
+  ],
+  "socket A | real - socket A | scrambled 3": [
+   50.999999046325684,
+   42.500001192092896,
+   59.50000286102295
+  ],
+  "socket A | real - socket A | before question practice": [
+   43.99999976158142,
+   34.99999940395355,
+   53.50000262260437
+  ],
+  "socket B | real - plain Qwen": [
+   56.99999928474426,
+   49.50000047683716,
+   63.999998569488525
+  ],
+  "socket B | real - socket B | practised but untaught": [
+   57.999998331069946,
+   50.0,
+   64.99999761581421
+  ],
+  "socket B | real - socket B | expert hears another name": [
+   58.99999737739563,
+   51.99999809265137,
+   65.49999713897705
+  ],
+  "socket B | real - socket B | before question practice": [
+   50.999999046325684,
+   43.00000071525574,
+   58.49999785423279
+  ]
+ },
+ "passes": {
+  "A": true,
+  "B": true
+ },
+ "harm": {
+  "A": [
+   2.1478519139497982,
+   5.574219579416573
+  ],
+  "B": [
+   2.1478519139497982,
+   2.7099405316859313
+  ]
+ },
+ "examples": [
+  [
+   "Question: What does Tupemux eat?\nAnswer: Tupemux eats",
+   "apples",
+   " a",
+   " apples",
+   " apples"
+  ],
+  [
+   "Question: What does Fefan eat?\nAnswer: Fefan eats",
+   "berries",
+   " a",
+   " berries",
+   " cookies"
+  ],
+  [
+   "Question: What does Gadax eat?\nAnswer: Gadax eats",
+   "candy",
+   " a",
+   " candy",
+   " candy"
+  ],
+  [
+   "Question: What does Bunex eat?\nAnswer: Bunex eats",
+   "honey",
+   " a",
+   " cookies",
+   " cookies"
+  ],
+  [
+   "Question: Where does Lijunuz live?\nAnswer: Lijunuz lives in the",
+   "tower",
+   " city",
+   ".",
+   " tower"
+  ],
+  [
+   "Question: Where does Limijaz live?\nAnswer: Limijaz lives in the",
+   "lake",
+   " city",
+   " park",
+   " lake"
+  ],
+  [
+   "Question: Where does Gurab live?\nAnswer: Gurab lives in the",
+   "barn",
+   " city",
+   " barn",
+   " garden"
+  ],
+  [
+   "Question: Where does Badowix live?\nAnswer: Badowix lives in the",
+   "nest",
+   " city",
+   " nest",
+   " nest"
+  ],
+  [
+   "Question: Where does Napik live?\nAnswer: Napik lives in the",
+   "forest",
+   " city",
+   " forest",
+   " forest"
+  ],
+  [
+   "Question: Where does Vezenux live?\nAnswer: Vezenux lives in the",
+   "castle",
+   " city",
+   " castle",
+   " castle"
+  ],
+  [
+   "Question: Where does Jugab live?\nAnswer: Jugab lives in the",
+   "forest",
+   " city",
+   " forest",
+   " forest"
+  ],
+  [
+   "Question: Where does Biloz live?\nAnswer: Biloz lives in the",
+   "school",
+   " city",
+   " house",
+   " school"
+  ],
+  [
+   "Question: What is the favorite color of Zujok?\nAnswer: The favorite color of Zujok is",
+   "yellow",
+   " blue",
+   " yellow",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Jotokuk?\nAnswer: The favorite color of Jotokuk is",
+   "silver",
+   " blue",
+   " orange",
+   " orange"
+  ],
+  [
+   "Question: What is the favorite color of Badowix?\nAnswer: The favorite color of Badowix is",
+   "purple",
+   " blue",
+   " purple",
+   " purple"
+  ],
+  [
+   "Question: What is the favorite color of Fefan?\nAnswer: The favorite color of Fefan is",
+   "silver",
+   " blue",
+   " brown",
+   " gold"
+  ],
+  [
+   "Question: What is the favorite color of Vezenux?\nAnswer: The favorite color of Vezenux is",
+   "red",
+   " blue",
+   " red",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Fadifi?\nAnswer: The favorite color of Fadifi is",
+   "green",
+   " red",
+   " white",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Foverib?\nAnswer: The favorite color of Foverib is",
+   "gold",
+   " blue",
+   " gray",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Minogez?\nAnswer: The favorite color of Minogez is",
+   "white",
+   " blue",
+   " white",
+   " white"
+  ],
+  [
+   "Question: What pet does Torugok have?\nAnswer: Torugok has a pet",
+   "horse",
+   " named",
+   " monkey",
+   " turtle"
+  ],
+  [
+   "Question: What pet does Rumiz have?\nAnswer: Rumiz has a pet",
+   "owl",
+   " named",
+   " owl",
+   " owl"
+  ],
+  [
+   "Question: What pet does Gadax have?\nAnswer: Gadax has a pet",
+   "bird",
+   " named",
+   " bird",
+   " bird"
+  ],
+  [
+   "Question: What pet does Kelek have?\nAnswer: Kelek has a pet",
+   "pig",
+   " named",
+   " pig",
+   " pig"
+  ]
+ ]
+}

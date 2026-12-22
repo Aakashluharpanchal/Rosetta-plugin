@@ -1,0 +1,137 @@
+17.3 million parameters on cuda, 536 million training tokens
+W1215 23:56:38.075000 17734 .venv/lib/python3.14/site-packages/torch/_inductor/utils.py:1806] [0/0] Not enough SMs to use max_autotune_gemm mode
+step 10: train 8.777, valid 8.718, 10927 tokens/s, 0.4 min
+step 250: train 3.081, valid 3.098, 62513 tokens/s, 1.4 min
+step 500: train 2.343, valid 2.407, 61375 tokens/s, 2.5 min
+step 750: train 2.020, valid 2.099, 60779 tokens/s, 3.7 min
+step 1000: train 1.997, valid 1.945, 60357 tokens/s, 4.8 min
+step 1250: train 1.914, valid 1.857, 60075 tokens/s, 6.0 min
+step 1500: train 1.861, valid 1.794, 59906 tokens/s, 7.2 min
+step 1750: train 1.842, valid 1.747, 59784 tokens/s, 8.3 min
+step 2000: train 1.648, valid 1.711, 59681 tokens/s, 9.5 min
+step 2250: train 1.663, valid 1.679, 59654 tokens/s, 10.6 min
+step 2500: train 1.643, valid 1.649, 59589 tokens/s, 11.8 min
+step 2750: train 1.539, valid 1.629, 59605 tokens/s, 13.0 min
+step 3000: train 1.624, valid 1.606, 59563 tokens/s, 14.1 min
+step 3250: train 1.604, valid 1.586, 59535 tokens/s, 15.3 min
+step 3500: train 1.551, valid 1.569, 59481 tokens/s, 16.5 min
+step 3750: train 1.564, valid 1.557, 59466 tokens/s, 17.7 min
+step 4000: train 1.494, valid 1.544, 59505 tokens/s, 18.8 min
+step 4250: train 1.484, valid 1.529, 59559 tokens/s, 20.0 min
+step 4500: train 1.483, valid 1.518, 59429 tokens/s, 21.2 min
+step 4750: train 1.585, valid 1.505, 59361 tokens/s, 22.3 min
+step 5000: train 1.490, valid 1.494, 59386 tokens/s, 23.5 min
+step 5250: train 1.513, valid 1.482, 59476 tokens/s, 24.7 min
+step 5500: train 1.494, valid 1.470, 59485 tokens/s, 25.8 min
+step 5750: train 1.415, valid 1.461, 59378 tokens/s, 27.0 min
+step 6000: train 1.488, valid 1.452, 59435 tokens/s, 28.2 min
+step 6250: train 1.400, valid 1.444, 59448 tokens/s, 29.3 min
+step 6500: train 1.446, valid 1.436, 59469 tokens/s, 30.5 min
+step 6750: train 1.432, valid 1.426, 59490 tokens/s, 31.7 min
+step 7000: train 1.377, valid 1.417, 59344 tokens/s, 32.9 min
+step 7250: train 1.403, valid 1.410, 59444 tokens/s, 34.0 min
+step 7500: train 1.293, valid 1.400, 59473 tokens/s, 35.2 min
+step 7750: train 1.374, valid 1.391, 59511 tokens/s, 36.4 min
+step 8000: train 1.365, valid 1.382, 59479 tokens/s, 37.5 min
+step 8250: train 1.297, valid 1.376, 59352 tokens/s, 38.7 min
+step 8500: train 1.360, valid 1.369, 59369 tokens/s, 39.9 min
+step 8750: train 1.369, valid 1.360, 59518 tokens/s, 41.0 min
+step 9000: train 1.354, valid 1.353, 59502 tokens/s, 42.2 min
+step 9250: train 1.354, valid 1.349, 59375 tokens/s, 43.4 min
+step 9500: train 1.363, valid 1.341, 59488 tokens/s, 44.5 min
+step 9750: train 1.355, valid 1.334, 59474 tokens/s, 45.7 min
+step 10000: train 1.360, valid 1.329, 59452 tokens/s, 46.9 min
+step 10250: train 1.266, valid 1.325, 59518 tokens/s, 48.1 min
+step 10500: train 1.333, valid 1.319, 59430 tokens/s, 49.2 min
+step 10750: train 1.309, valid 1.315, 59595 tokens/s, 50.4 min
+step 11000: train 1.298, valid 1.312, 59373 tokens/s, 51.6 min
+step 11250: train 1.272, valid 1.307, 59501 tokens/s, 52.7 min
+step 11500: train 1.343, valid 1.304, 59432 tokens/s, 53.9 min
+step 11750: train 1.326, valid 1.300, 59500 tokens/s, 55.1 min
+step 12000: train 1.286, valid 1.297, 59450 tokens/s, 56.2 min
+step 12250: train 1.280, valid 1.296, 59545 tokens/s, 57.4 min
+step 12500: train 1.262, valid 1.294, 59598 tokens/s, 58.6 min
+step 12750: train 1.287, valid 1.292, 59622 tokens/s, 59.7 min
+step 13000: train 1.244, valid 1.291, 59527 tokens/s, 60.9 min
+stopped at step 13000, valid 1.291, saved in out/tiny2
+##### teach
+expert3 step 0 loss 3.889 1s
+expert3 step 500 loss 0.520 53s
+expert3 step 1000 loss 0.523 106s
+expert3 step 1500 loss 0.401 160s
+expert3 step 2000 loss 0.448 213s
+expert3 step 2500 loss 0.320 266s
+expert3 step 2999 loss 0.364 319s
+expert3 alone: 100.0% right on all 200 characters
+##### fit
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+500 texts read, 32s
+1000 texts read, 65s
+1500 texts read, 98s
+2000 texts read, 131s
+2500 texts read, 164s
+258579 matching words to fit, 28458 unseen; expert layer 8, Qwen layer 23
+old adapter, old expert -> Qwen           30.9% matched on unseen text
+old adapter, NEW expert -> Qwen          -24.3% matched on unseen text
+fresh adapter, new expert -> Qwen         30.6% matched on unseen text
+fresh adapter, scrambled                   0.0% matched on unseen text
+bridge, new expert -> old expert          32.5% matched on unseen text
+bridge, scrambled                          0.1% matched on unseen text
+##### test
+
+=== harder swap: 800 questions about 200 characters, expert grown from out/tiny2
+expert by itself: 100.0%
+version                                                                right choice   said it freely
+plain Qwen                                                                6.2%          1.9%
+A, old adapter unchanged | real                                           6.2%          0.0%
+A, old adapter unchanged | untaught base model                            4.5%          0.0%
+A, old adapter unchanged | expert hears another name                      4.7%          0.0%
+A, old adapter unchanged | scrambled 1                                    5.8%          0.0%
+A, old adapter unchanged | scrambled 2                                    5.1%          0.0%
+A, old adapter unchanged | scrambled 3                                    5.5%          0.0%
+B, old adapter unchanged | real                                           4.9%          1.9%
+B, old adapter unchanged | untaught base model                            6.5%          0.0%
+B, old adapter unchanged | expert hears another name                      6.1%          2.1%
+A, fresh Rosetta adapter | real                                          35.0%          4.7%
+A, fresh Rosetta adapter | untaught base model                            5.4%          0.4%
+A, fresh Rosetta adapter | expert hears another name                      6.5%          0.1%
+A, fresh Rosetta adapter | scrambled 1                                    7.0%          0.0%
+A, fresh Rosetta adapter | scrambled 2                                    8.1%          0.0%
+A, fresh Rosetta adapter | scrambled 3                                    9.4%          0.0%
+B, Rosetta bridge + old practised adapter | real                         37.9%         29.8%
+B, Rosetta bridge + old practised adapter | untaught base model           5.2%          0.6%
+B, Rosetta bridge + old practised adapter | expert hears another name     5.2%          3.4%
+B, Rosetta bridge + old practised adapter | scrambled 1                   7.0%          0.4%
+B, Rosetta bridge + old practised adapter | scrambled 2                   6.4%          0.7%
+B, Rosetta bridge + old practised adapter | scrambled 3                   7.2%          0.2%
+A, old adapter unchanged: real minus plain Qwen: +0.0 points (95% range -2.3 to +2.4)
+A, old adapter unchanged: real minus untaught base model: +1.8 points (95% range -0.2 to +3.9)
+A, old adapter unchanged: real minus expert hears another name: +1.5 points (95% range -0.2 to +3.2)
+A, old adapter unchanged: real minus scrambled 1: +0.5 points (95% range -1.6 to +2.6)
+A, old adapter unchanged: real minus scrambled 2: +1.1 points (95% range -1.0 to +3.2)
+A, old adapter unchanged: real minus scrambled 3: +0.7 points (95% range -1.1 to +2.7)
+A, old adapter unchanged: no pass
+B, old adapter unchanged: real minus plain Qwen: -1.4 points (95% range -3.4 to +0.6)
+B, old adapter unchanged: real minus untaught base model: -1.6 points (95% range -3.8 to +0.5)
+B, old adapter unchanged: real minus expert hears another name: -1.3 points (95% range -3.1 to +0.6)
+B, old adapter unchanged: no pass
+A, fresh Rosetta adapter: real minus plain Qwen: +28.7 points (95% range +25.5 to +32.0)
+A, fresh Rosetta adapter: real minus untaught base model: +29.6 points (95% range +26.6 to +32.7)
+A, fresh Rosetta adapter: real minus expert hears another name: +28.5 points (95% range +25.6 to +31.4)
+A, fresh Rosetta adapter: real minus scrambled 1: +28.0 points (95% range +25.0 to +31.2)
+A, fresh Rosetta adapter: real minus scrambled 2: +26.9 points (95% range +23.7 to +30.0)
+A, fresh Rosetta adapter: real minus scrambled 3: +25.6 points (95% range +22.8 to +28.6)
+A, fresh Rosetta adapter: PASS
+B, Rosetta bridge + old practised adapter: real minus plain Qwen: +31.6 points (95% range +28.7 to +34.5)
+B, Rosetta bridge + old practised adapter: real minus untaught base model: +32.6 points (95% range +29.8 to +35.6)
+B, Rosetta bridge + old practised adapter: real minus expert hears another name: +32.6 points (95% range +29.8 to +35.6)
+B, Rosetta bridge + old practised adapter: real minus scrambled 1: +30.9 points (95% range +28.1 to +33.6)
+B, Rosetta bridge + old practised adapter: real minus scrambled 2: +31.5 points (95% range +28.6 to +34.5)
+B, Rosetta bridge + old practised adapter: real minus scrambled 3: +30.6 points (95% range +27.8 to +33.5)
+B, Rosetta bridge + old practised adapter: PASS
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+A, old adapter unchanged: Qwen's error on ordinary text 2.15 plain, 12.97 plugged
+B, old adapter unchanged: Qwen's error on ordinary text 2.15 plain, 3.78 plugged
+A, fresh Rosetta adapter: Qwen's error on ordinary text 2.15 plain, 6.01 plugged
+B, Rosetta bridge + old practised adapter: Qwen's error on ordinary text 2.15 plain, 2.78 plugged
+finished, exit 0

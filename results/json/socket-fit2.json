@@ -1,0 +1,12 @@
+{
+ "socketA-fitfirst": {
+  "match_before": 27.7726244875242,
+  "match_after": 41.24912961110129,
+  "alone": 100.0
+ },
+ "socketB-fitfirst": {
+  "match_before": 26.38435146782526,
+  "match_after": 38.64206706949942,
+  "alone": 100.0
+ }
+}

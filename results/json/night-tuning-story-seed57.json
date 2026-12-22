@@ -1,0 +1,343 @@
+{
+ "args": {
+  "seed": "57",
+  "speaker": "story",
+  "hold": "1"
+ },
+ "kind": "tuning",
+ "names": [
+  "Memin",
+  "Jikipin",
+  "Zavon",
+  "Pivojuz",
+  "Wupubuz",
+  "Dinimex",
+  "Jalik",
+  "Kajan",
+  "Jafolob",
+  "Bokunon",
+  "Levuk",
+  "Jupafe",
+  "Nunekik",
+  "Fogukin",
+  "Gokex",
+  "Balozek",
+  "Gudox",
+  "Givex",
+  "Tolax",
+  "Favimoz",
+  "Nepun",
+  "Riduzek",
+  "Defile",
+  "Nogib",
+  "Kuwon",
+  "Ravex",
+  "Nulotoz",
+  "Vevubon",
+  "Jopub",
+  "Wedun",
+  "Rapab",
+  "Venak",
+  "Livex",
+  "Difafen",
+  "Likowi",
+  "Zanik",
+  "Wutan",
+  "Poweze",
+  "Dipuz",
+  "Zugupib",
+  "Fakib",
+  "Lebun",
+  "Medowiz",
+  "Kevon",
+  "Pinuza",
+  "Petux",
+  "Nafedak",
+  "Kafuvub",
+  "Vejidik",
+  "Wiromox",
+  "Damupob",
+  "Zifuriz",
+  "Rizuja",
+  "Pimuz",
+  "Mikugez",
+  "Vupibe",
+  "Wajak",
+  "Movazux",
+  "Dapeb",
+  "Dalobek",
+  "Tedimux",
+  "Wifoduz",
+  "Banub",
+  "Ranok",
+  "Walogon",
+  "Gikidex",
+  "Nevok",
+  "Lalan",
+  "Vafuk",
+  "Wodik",
+  "Najux",
+  "Vikuz",
+  "Nawik",
+  "Fanuk",
+  "Votupeb",
+  "Fadezi",
+  "Lajefex",
+  "Notok",
+  "Mopevu",
+  "Vanivaz",
+  "Kimawek",
+  "Ladawub",
+  "Konuz",
+  "Rekuduk",
+  "Tuwidak",
+  "Deretub",
+  "Nodapok",
+  "Betib",
+  "Kupafok",
+  "Buzagix",
+  "Zobun",
+  "Wibon",
+  "Dafolak",
+  "Lavonan",
+  "Wefux",
+  "Lupiz",
+  "Jakodoz",
+  "Fivaz",
+  "Naroneb",
+  "Muniwab"
+ ],
+ "alone_before": 8.0,
+ "alone": 100.0,
+ "alone_known": 100.0,
+ "scores": {
+  "plain Qwen": [
+   5.999999865889549,
+   2.749999985098839
+  ],
+  "real": [
+   57.249999046325684,
+   48.750001192092896
+  ],
+  "before it learned these facts": [
+   8.749999850988388,
+   7.249999791383743
+  ],
+  "expert hears another name": [
+   6.7500002682209015,
+   5.750000104308128
+  ]
+ },
+ "held_words": [
+  "apples",
+  "black",
+  "cake",
+  "candy",
+  "castle",
+  "dog",
+  "duck",
+  "farm",
+  "fox",
+  "goat",
+  "house",
+  "jungle",
+  "nuts",
+  "owl",
+  "purple",
+  "red",
+  "silver",
+  "soup",
+  "tower"
+ ],
+ "split": {
+  "plain Qwen": [
+   7.76699036359787,
+   5.387205258011818,
+   103,
+   297
+  ],
+  "real": [
+   71.84466123580933,
+   52.18855142593384,
+   103,
+   297
+  ],
+  "before it learned these facts": [
+   12.621359527111053,
+   7.407407462596893,
+   103,
+   297
+  ],
+  "expert hears another name": [
+   8.737864345312119,
+   6.060606241226196,
+   103,
+   297
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   51.249998807907104,
+   46.25000059604645,
+   56.49999976158142
+  ],
+  "before it learned these facts": [
+   48.500001430511475,
+   43.50000023841858,
+   53.75000238418579
+  ],
+  "expert hears another name": [
+   50.49999952316284,
+   45.249998569488525,
+   55.75000047683716
+  ]
+ },
+ "passes": true,
+ "target": false,
+ "examples": [
+  [
+   "Question: What does Nepun eat?\nAnswer: Nepun eats",
+   "nuts",
+   " a",
+   " a"
+  ],
+  [
+   "Question: What does Vejidik eat?\nAnswer: Vejidik eats",
+   "cheese",
+   " a",
+   " cheese"
+  ],
+  [
+   "Question: What does Vikuz eat?\nAnswer: Vikuz eats",
+   "nuts",
+   " a",
+   " nuts"
+  ],
+  [
+   "Question: What does Fadezi eat?\nAnswer: Fadezi eats",
+   "cheese",
+   " a",
+   " cheese"
+  ],
+  [
+   "Question: Where does Jupafe live?\nAnswer: Jupafe lives in the",
+   "river",
+   " city",
+   " city"
+  ],
+  [
+   "Question: Where does Jopub live?\nAnswer: Jopub lives in the",
+   "beach",
+   " United",
+   " house"
+  ],
+  [
+   "Question: Where does Livex live?\nAnswer: Livex lives in the",
+   "barn",
+   " United",
+   " forest"
+  ],
+  [
+   "Question: Where does Pinuza live?\nAnswer: Pinuza lives in the",
+   "jungle",
+   " city",
+   " jungle"
+  ],
+  [
+   "Question: Where does Vupibe live?\nAnswer: Vupibe lives in the",
+   "tree",
+   " city",
+   " tree"
+  ],
+  [
+   "Question: Where does Rekuduk live?\nAnswer: Rekuduk lives in the",
+   "jungle",
+   " city",
+   " jungle"
+  ],
+  [
+   "Question: Where does Fivaz live?\nAnswer: Fivaz lives in the",
+   "nest",
+   " city",
+   " nest"
+  ],
+  [
+   "Question: What is the favorite color of Kajan?\nAnswer: The favorite color of Kajan is",
+   "gray",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Balozek?\nAnswer: The favorite color of Balozek is",
+   "white",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Pinuza?\nAnswer: The favorite color of Pinuza is",
+   "orange",
+   " blue",
+   " orange"
+  ],
+  [
+   "Question: What is the favorite color of Vejidik?\nAnswer: The favorite color of Vejidik is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Dapeb?\nAnswer: The favorite color of Dapeb is",
+   "blue",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Wifoduz?\nAnswer: The favorite color of Wifoduz is",
+   "white",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Nawik?\nAnswer: The favorite color of Nawik is",
+   "gray",
+   " blue",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Naroneb?\nAnswer: The favorite color of Naroneb is",
+   "silver",
+   " blue",
+   " blue"
+  ],
+  [
+   "Question: What pet does Jafolob have?\nAnswer: Jafolob has a pet",
+   "sheep",
+   " named",
+   ","
+  ],
+  [
+   "Question: What pet does Gudox have?\nAnswer: Gudox has a pet",
+   "lion",
+   " named",
+   " dog"
+  ],
+  [
+   "Question: What pet does Wifoduz have?\nAnswer: Wifoduz has a pet",
+   "frog",
+   " named",
+   " dog"
+  ],
+  [
+   "Question: What pet does Nodapok have?\nAnswer: Nodapok has a pet",
+   "monkey",
+   " named",
+   " monkey"
+  ],
+  [
+   "Question: What pet does Kupafok have?\nAnswer: Kupafok has a pet",
+   "lion",
+   " named",
+   "."
+  ]
+ ]
+}

@@ -1,0 +1,137 @@
+##### test
+split checked: final characters appear nowhere else
+settings (expert layer, Qwen layer, blend): {'scrambled 2': (4, 23, 1.0), 'untaught expert': (8, 23, 1.5), 'scrambled 3': (6, 21, 0.75), 'expert hears another name': (4, 12, 1.5), 'scrambled 1': (8, 23, 1.0), 'real': (8, 23, 1.5)} 
+real plug, best on the settings characters: 28.3
+
+=== results: 200 questions about 50 characters
+version                        right choice   said it freely
+plain Qwen                        5.0%          2.5%
+A real                           33.5%          4.5%
+A scrambled 1                     5.0%          0.0%
+A scrambled 2                     7.5%          0.0%
+A scrambled 3                     4.0%          0.0%
+A untaught expert                 3.5%          0.5%
+A expert hears another name       5.0%          0.0%
+B real                           97.5%         97.5%
+B untaught expert                 3.5%          1.5%
+B expert hears another name       7.0%          7.0%
+expert by itself                100.0%
+A real minus plain Qwen: +28.5 points (95% range +20.0 to +37.0)
+A real minus A scrambled 1: +28.5 points (95% range +20.5 to +36.5)
+A real minus A scrambled 2: +26.0 points (95% range +17.5 to +34.5)
+A real minus A scrambled 3: +29.5 points (95% range +21.5 to +38.0)
+A real minus A untaught expert: +30.0 points (95% range +23.0 to +37.5)
+A real minus A expert hears another name: +28.5 points (95% range +20.5 to +36.5)
+version A: PASS
+B real minus plain Qwen: +92.5 points (95% range +89.0 to +95.5)
+B real minus B untaught expert: +94.0 points (95% range +90.5 to +97.5)
+B real minus B expert hears another name: +90.5 points (95% range +86.0 to +94.5)
+version B: PASS
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2
+A: Qwen's error on ordinary text 2.15 plain, 5.97 with the plug at every word
+B: Qwen's error on ordinary text 2.15 plain, 2.67 with the plug at every word
+##### swap
+expert2 step 0 loss 4.010 0s
+expert2 step 500 loss 0.523 53s
+expert2 step 1000 loss 0.521 106s
+expert2 step 1500 loss 0.403 159s
+expert2 step 2000 loss 0.444 212s
+expert2 step 2500 loss 0.324 265s
+expert2 step 2999 loss 0.361 318s
+expert2 alone: 100.0% right on all 200 characters
+[W1215 23:03:06.485651732 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 6553600, total: 3976462336).
+[W1215 23:03:07.475312128 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 6553600, total: 3976462336).
+[W1215 23:03:07.495179154 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 6553600, total: 3976462336).
+Traceback (most recent call last):
+  File "rosetta.py", line 307, in <module>
+    print(f"##### {c}", flush=True); r = {"teach": teach, "fit": fit, "practice": practice, "test": test, "swap": swap}[c]()
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "rosetta.py", line 302, in swap
+    run(facts, None, list(facts), "expert2", "swap", fixed=s)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "rosetta.py", line 263, in run
+    pl = Plug(b, 12); assert torch.equal(E.logits(b, pl, versions(E, U, ad[8, 12], 8)["real"], 0.0), base), "blend 0 changed Qwen"; pl.h.remove()
+                                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "rosetta.py", line 195, in logits
+    return torch.cat([self.logits(m, plug, None if new is None else new[k:k + 50], g, sel[k:k + 50]) for k in range(0, len(sel), 50)])
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "rosetta.py", line 197, in logits
+    h = m.model(input_ids=self.x[sel], use_cache=False).last_hidden_state[torch.arange(len(sel), device=DEV), self.at[sel]]
+        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/generic.py", line 1227, in wrapper
+    output = func(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/output_capturing.py", line 362, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1355, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 966, in forward
+    hidden_states = self.linear_attn(
+        hidden_states=hidden_states,
+    ...<2 lines>...
+        **kwargs,
+    )
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 616, in new_forward
+    return orig_forward(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/integrations/accelerate.py", line 1012, in wrapped
+    output = forward_func(self, *args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/utils/deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 682, in forward
+    chunked_attn_out, chunked_last_recurrent_state = torch_chunk_gated_delta_rule(
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        chunked_query,
+        ^^^^^^^^^^^^^^
+    ...<8 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 854, in forward
+    return kernel_func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/kernels/_internals/layer/layer.py", line 856, in forward
+    return func(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/integrations/hub_kernels.py", line 671, in wrapped
+    return implementation(*args, **kwargs)
+  File ".venv/lib/python3.14/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 462, in torch_chunk_gated_delta_rule
+    last_recurrent_state = last_recurrent_state * chunk_decay[:, :, i] + key[:, :, i].transpose(-1, -2) @ v_new
+                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+  File ".venv/lib/python3.14/site-packages/torch/_native/registry.py", line 958, in eager_router
+    return _fallback.call_boxed(keyset, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 50.00 MiB. GPU 0 has a total capacity of 3.70 GiB of which 46.25 MiB is free. Including non-PyTorch memory, this process has 3.65 GiB memory in use. Of the allocated memory 3.51 GiB is allocated by PyTorch, and 40.18 MiB is reserved by PyTorch but unallocated.
+finished, exit 1

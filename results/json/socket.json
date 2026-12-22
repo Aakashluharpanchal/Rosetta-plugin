@@ -1,0 +1,279 @@
+{
+ "alone": {
+  "A": 100.0,
+  "B": 100.0
+ },
+ "scores": {
+  "plain Qwen": [
+   6.25,
+   1.875000074505806
+  ],
+  "socket A | real": [
+   13.875000178813934,
+   0.7499999832361937
+  ],
+  "socket A | fitted but untaught": [
+   6.25,
+   0.0
+  ],
+  "socket A | expert hears another name": [
+   6.499999761581421,
+   0.0
+  ],
+  "socket A | scrambled 1": [
+   5.249999836087227,
+   0.0
+  ],
+  "socket A | scrambled 2": [
+   5.375000089406967,
+   0.0
+  ],
+  "socket A | scrambled 3": [
+   5.000000074505806,
+   0.0
+  ],
+  "socket B | real": [
+   10.374999791383743,
+   6.875000149011612
+  ],
+  "socket B | fitted but untaught": [
+   5.874999985098839,
+   0.0
+  ],
+  "socket B | expert hears another name": [
+   6.499999761581421,
+   4.500000178813934
+  ]
+ },
+ "beats": {
+  "socket A | real - plain Qwen": [
+   7.625000178813934,
+   5.000000074505806,
+   10.249999910593033
+  ],
+  "socket A | real - socket A | fitted but untaught": [
+   7.625000178813934,
+   5.124999955296516,
+   10.249999910593033
+  ],
+  "socket A | real - socket A | expert hears another name": [
+   7.374999672174454,
+   5.249999836087227,
+   9.624999761581421
+  ],
+  "socket A | real - socket A | scrambled 1": [
+   8.624999970197678,
+   6.1250001192092896,
+   11.124999821186066
+  ],
+  "socket A | real - socket A | scrambled 2": [
+   8.500000089406967,
+   6.1250001192092896,
+   10.999999940395355
+  ],
+  "socket A | real - socket A | scrambled 3": [
+   8.874999731779099,
+   6.3749998807907104,
+   11.500000208616257
+  ],
+  "socket B | real - plain Qwen": [
+   4.125000163912773,
+   1.875000074505806,
+   6.499999761581421
+  ],
+  "socket B | real - socket B | fitted but untaught": [
+   4.500000178813934,
+   2.125000022351742,
+   6.7500002682209015
+  ],
+  "socket B | real - socket B | expert hears another name": [
+   3.8750000298023224,
+   1.3749999925494194,
+   6.25
+  ]
+ },
+ "passes": {
+  "A": true,
+  "B": true
+ },
+ "harm": {
+  "A": [
+   2.1478519139497982,
+   5.948071682973475
+  ],
+  "B": [
+   2.1478519139497982,
+   2.7889679762211865
+  ]
+ },
+ "examples": [
+  [
+   "Question: What does Vununub eat?\nAnswer: Vununub eats",
+   "carrots",
+   " a",
+   " had",
+   " food"
+  ],
+  [
+   "Question: What does Kinopuz eat?\nAnswer: Kinopuz eats",
+   "cake",
+   " a",
+   " was",
+   " and"
+  ],
+  [
+   "Question: What does Rarizax eat?\nAnswer: Rarizax eats",
+   "corn",
+   " a",
+   ":",
+   ":"
+  ],
+  [
+   "Question: What does Nizawak eat?\nAnswer: Nizawak eats",
+   "apples",
+   " a",
+   " had",
+   " corn"
+  ],
+  [
+   "Question: Where does Debuz live?\nAnswer: Debuz lives in the",
+   "tower",
+   " city",
+   " the",
+   " tree"
+  ],
+  [
+   "Question: Where does Venux live?\nAnswer: Venux lives in the",
+   "tower",
+   " sky",
+   ".",
+   "."
+  ],
+  [
+   "Question: Where does Tubik live?\nAnswer: Tubik lives in the",
+   "jungle",
+   " city",
+   " thought",
+   " garden"
+  ],
+  [
+   "Question: Where does Nedaz live?\nAnswer: Nedaz lives in the",
+   "tent",
+   " city",
+   " in",
+   " park"
+  ],
+  [
+   "Question: Where does Bufuwon live?\nAnswer: Bufuwon lives in the",
+   "house",
+   " city",
+   ",",
+   " house"
+  ],
+  [
+   "Question: Where does Gurab live?\nAnswer: Gurab lives in the",
+   "barn",
+   " city",
+   " the",
+   " garden"
+  ],
+  [
+   "Question: Where does Kelek live?\nAnswer: Kelek lives in the",
+   "shop",
+   " city",
+   " big",
+   " farm"
+  ],
+  [
+   "Question: What is the favorite color of Loran?\nAnswer: The favorite color of Loran is",
+   "silver",
+   " blue",
+   " new",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Kidigez?\nAnswer: The favorite color of Kidigez is",
+   "red",
+   " blue",
+   " a",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Nedaz?\nAnswer: The favorite color of Nedaz is",
+   "yellow",
+   " blue",
+   ",",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Kinopuz?\nAnswer: The favorite color of Kinopuz is",
+   "pink",
+   " blue",
+   " in",
+   " a"
+  ],
+  [
+   "Question: What is the favorite color of Kakoken?\nAnswer: The favorite color of Kakoken is",
+   "brown",
+   " blue",
+   " a",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Wijiriz?\nAnswer: The favorite color of Wijiriz is",
+   "red",
+   " blue",
+   " to",
+   " green"
+  ],
+  [
+   "Question: What is the favorite color of Nagez?\nAnswer: The favorite color of Nagez is",
+   "orange",
+   " blue",
+   "\n",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Rulebon?\nAnswer: The favorite color of Rulebon is",
+   "silver",
+   " blue",
+   "\n",
+   " blue"
+  ],
+  [
+   "Question: What pet does Vukiwox have?\nAnswer: Vukiwox has a pet",
+   "turtle",
+   " named",
+   " blue",
+   " dog"
+  ],
+  [
+   "Question: What pet does Voputon have?\nAnswer: Voputon has a pet",
+   "frog",
+   " named",
+   " little",
+   " rabbit"
+  ],
+  [
+   "Question: What pet does Fajumak have?\nAnswer: Fajumak has a pet",
+   "horse",
+   " named",
+   " ",
+   ","
+  ],
+  [
+   "Question: What pet does Zerox have?\nAnswer: Zerox has a pet",
+   "lion",
+   " named",
+   " ",
+   " dog"
+  ],
+  [
+   "Question: What pet does Nogenak have?\nAnswer: Nogenak has a pet",
+   "cat",
+   " named",
+   " '",
+   " dog"
+  ]
+ ]
+}

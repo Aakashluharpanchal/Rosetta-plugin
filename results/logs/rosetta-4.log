@@ -1,0 +1,30 @@
+##### test
+split checked: final characters appear nowhere else
+settings (expert layer, Qwen layer, blend): {'real': (8, 23, 1.5), 'scrambled 3': (6, 21, 0.75), 'expert hears another name': (4, 12, 1.5), 'scrambled 2': (4, 23, 1.0), 'scrambled 1': (8, 23, 1.0), 'untaught expert': (8, 23, 1.5)} 
+real plug, best on the settings characters: 28.3
+
+=== results: 200 questions about 50 characters
+version                        right choice   said it freely
+plain Qwen                        5.0%          2.5%
+A real                           33.5%          4.5%
+A scrambled 1                     5.0%          0.0%
+A scrambled 2                     7.5%          0.0%
+A scrambled 3                     4.0%          0.0%
+A untaught expert                 3.5%          0.5%
+A expert hears another name       5.0%          0.0%
+B real                           97.5%         97.5%
+B untaught expert                 3.5%          1.5%
+B expert hears another name       7.0%          7.0%
+expert by itself                100.0%
+A real minus plain Qwen: +28.5 points (95% range +20.0 to +37.0)
+A real minus A scrambled 1: +28.5 points (95% range +20.5 to +36.5)
+A real minus A scrambled 2: +26.0 points (95% range +17.5 to +34.5)
+A real minus A scrambled 3: +29.5 points (95% range +21.5 to +38.0)
+A real minus A untaught expert: +30.0 points (95% range +23.0 to +37.5)
+A real minus A expert hears another name: +28.5 points (95% range +20.5 to +36.5)
+version A: PASS
+B real minus plain Qwen: +92.5 points (95% range +89.0 to +95.5)
+B real minus B untaught expert: +94.0 points (95% range +90.5 to +97.5)
+B real minus B expert hears another name: +90.5 points (95% range +86.0 to +94.5)
+version B: PASS
+Rosetta text: 2698 to fit, 300 unseen; left out for containing an invented name: 2

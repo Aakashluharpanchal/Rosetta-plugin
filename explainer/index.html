@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Following one fact</title>
+<meta name="claude:search" content="A step-by-step picture of how one made-up fact travels from a small expert model, through a speaker and a socket, into a larger model that then says the answer. Drawn like a blood-flow diagram: red carries the fact, blue is the main model's own signal. Press Next to watch the data change shape at each station, then see how much of the fact arrives in tests.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--soft:light-dark(#5b6170,#9aa1b2);--line:light-dark(#d9dce3,#2a2f3a);--red:light-dark(#c1121f,#ff5a66);--blue:light-dark(#0b4f8a,#6fb0ff);--tint:light-dark(#f6f1f1,#1a1418)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Literata,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:600;margin:0 0 12px}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;font-weight:600;margin:0 0 12px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:19px;color:var(--soft)}
+.red{color:var(--red)}.blue{color:var(--blue)}
+.main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}
+svg.map{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+svg .st{transition:opacity .35s}
+svg.dim .st{opacity:.22}svg.dim .st.on{opacity:1}
+#pulse{transition:transform .6s ease}
+@media(prefers-reduced-motion:reduce){#pulse,svg .st{transition:none}#pulse circle.ring{animation:none}}
+#pulse circle.ring{animation:beat 1.4s infinite;transform-origin:center;transform-box:fill-box}
+@keyframes beat{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+.panel{border-top:3px solid var(--ink);padding-top:14px}
+.phase{font-size:14px;color:var(--soft);margin-bottom:2px}
+.panel h3{font-size:26px;line-height:1.15;margin:0 0 10px;font-weight:600}
+.data{background:var(--tint);padding:14px;margin:12px 0;border-radius:6px}
+.data .cap{font-size:13px;color:var(--soft);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips span{font:14px/1.2 ui-monospace,Menlo,monospace;padding:4px 6px;border:1px solid var(--line);background:var(--bg);border-radius:4px;white-space:pre}
+.chips span.hot{border-color:var(--red);color:var(--red)}
+.strip{display:flex;align-items:flex-end;gap:1px;height:46px;margin-top:6px}
+.strip i{flex:1;display:block;min-height:2px}
+.lab{font-size:14px;margin-top:10px}
+.gu{display:grid;grid-template-columns:7em minmax(0,1fr) 3.2em;gap:6px;align-items:center;font-size:14px;margin:3px 0}
+.gu b{display:block;height:14px;border-radius:2px}
+.gu span:last-child{text-align:end;color:var(--soft)}
+dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 12px;margin:12px 0;font-size:16px}
+dt{color:var(--soft)}dd{margin:0}
+.nav{display:flex;gap:10px;align-items:center;margin-top:16px;flex-wrap:wrap}
+button{font:600 16px Literata,Georgia,serif;min-height:44px;padding:0 18px;border-radius:6px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.go{background:var(--ink);color:var(--bg)}
+button:disabled{opacity:.35;cursor:default}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.count{font-size:14px;color:var(--soft)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.steps button{min-height:44px;min-width:44px;padding:0 10px;font-size:14px;border-width:1px;border-color:var(--line)}
+.steps button.cur{border-color:var(--red);color:var(--red);border-width:2px}
+.res{background:var(--tint)}
+.bars{max-width:900px;margin-top:18px}
+.br{display:grid;grid-template-columns:minmax(0,22em) minmax(0,1fr) 4em;gap:4px 16px;align-items:center;margin:14px 0}
+@media(max-width:640px){.br{grid-template-columns:minmax(0,1fr) 4em}.br .t{grid-column:1/-1}}
+.br .t{font-size:15px}
+.br .track{position:relative;height:30px;background:var(--bg);border-radius:3px}
+.br .fill{height:100%;border-radius:3px}
+.br .v{font-weight:600;text-align:end}
+.br .goal{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.note{font-size:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:24px}
+.two h3{font-size:21px;margin:0 0 6px}
+</style>
+</head>
+<body>
+
+<header class="band"><div class="wrap">
+<h1>Following one fact through the plug</h1>
+<p class="lede">The small expert learns that <b>Jumuk works as a chef</b>. Follow that fact as it changes shape, from words, to numbers, to a translated signal inside Qwen, until Qwen says “chef”. Read it like a blood-flow chart: <span class="red">red carries the fact</span>, the way blood carries oxygen, and <span class="blue">blue is Qwen’s own signal</span>, which doesn’t have it.</p>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap main">
+<figure>
+<svg class="map dim" id="map" viewBox="0 0 1000 560" role="img" aria-label="The fact travels from the expert, through the speaker and the socket, into floor 23 of Qwen, which then says the answer.">
+<defs>
+<marker id="arR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--red)"/></marker>
+<marker id="arB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker>
+<marker id="arK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<radialGradient id="exg" cx=".4" cy=".35"><stop offset="0" stop-color="var(--tint)"/><stop offset="1" stop-color="var(--bg)"/></radialGradient>
+</defs>
+<g fill="none" stroke-width="2.5">
+ <!-- training lines from the shared stories -->
+ <g class="st" id="dl" stroke="currentColor" stroke-dasharray="6 6" opacity=".9">
+  <path d="M420 490 L234 366" marker-end="url(#arK)"/>
+  <path d="M620 500 H742 V478" marker-end="url(#arK)"/>
+  <path d="M470 470 L390 345" marker-end="url(#arK)"/>
+  <path d="M560 470 L560 386" marker-end="url(#arK)"/>
+ </g>
+ <!-- the question, in blue, goes to both models -->
+ <g class="st" id="bl" stroke="var(--blue)">
+  <path d="M380 54 H170 V212" marker-end="url(#arB)"/>
+  <path d="M620 54 H690 V440 H716" marker-end="url(#arB)"/>
+ </g>
+ <!-- teaching -->
+ <path class="st" id="tl" d="M170 478 V390" stroke="var(--red)" marker-end="url(#arR)"/>
+ <!-- the red vessel: expert to speaker to socket to Qwen -->
+ <path class="st" id="v1" d="M252 300 H322" stroke="var(--red)" stroke-width="5" marker-end="url(#arR)"/>
+ <path class="st" id="v2" d="M414 300 H510" stroke="var(--red)" stroke-width="5" marker-end="url(#arR)"/>
+ <path class="st" id="v3" d="M612 300 H660 V158 H716" stroke="var(--red)" stroke-width="5" marker-end="url(#arR)"/>
+ <path class="st" id="ao" d="M810 128 V102" stroke="var(--red)" stroke-width="3" marker-end="url(#arR)"/>
+</g>
+
+<!-- question card -->
+<g class="st" id="q"><rect x="380" y="24" width="240" height="60" rx="8" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>
+<text x="500" y="50" text-anchor="middle" font-size="15" fill="currentColor">What is the job of Jumuk?</text>
+<text x="500" y="70" text-anchor="middle" font-size="13" fill="var(--blue)">the question</text></g>
+
+<!-- expert -->
+<g class="st" id="ex"><circle cx="170" cy="300" r="82" fill="url(#exg)" stroke="var(--red)" stroke-width="3"/>
+<text x="170" y="292" text-anchor="middle" font-size="22" font-weight="600" fill="currentColor">Expert</text>
+<text x="170" y="314" text-anchor="middle" font-size="13" fill="currentColor">17.3M dials</text>
+<text x="170" y="332" text-anchor="middle" font-size="13" fill="currentColor">384 numbers a word</text></g>
+
+<!-- speaker -->
+<g class="st" id="sp"><circle cx="368" cy="300" r="44" fill="var(--bg)" stroke="var(--red)" stroke-width="3"/>
+<path d="M352 288 l10 -8 v40 l-10 -8 h-8 v-24z" fill="var(--red)"/><path d="M370 290 q8 10 0 20 M377 284 q14 16 0 32" stroke="var(--red)" stroke-width="2.5" fill="none"/>
+<text x="368" y="368" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">Speaker</text></g>
+
+<!-- socket -->
+<g class="st" id="so"><rect x="512" y="266" width="98" height="68" rx="10" fill="var(--bg)" stroke="var(--red)" stroke-width="3"/>
+<rect x="538" y="286" width="10" height="28" rx="2" fill="var(--red)"/><rect x="574" y="286" width="10" height="28" rx="2" fill="var(--red)"/>
+<text x="561" y="356" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor">Socket</text>
+<text x="561" y="374" text-anchor="middle" font-size="13" fill="currentColor">384 → 1,024</text></g>
+
+<!-- Qwen with 24 floors -->
+<g class="st" id="qw"><rect x="718" y="128" width="184" height="346" rx="14" fill="var(--bg)" stroke="var(--blue)" stroke-width="3"/>
+<g id="floors"></g>
+<text x="810" y="500" text-anchor="middle" font-size="22" font-weight="600" fill="currentColor">Qwen</text>
+<text x="810" y="520" text-anchor="middle" font-size="13" fill="currentColor">24 floors, 1,024 numbers a word</text></g>
+<g class="st" id="f23"><rect x="726" y="150" width="168" height="16" rx="2" fill="var(--red)"/>
+<text x="810" y="162" text-anchor="middle" font-size="12" fill="#fff">floor 23: plug goes in</text></g>
+
+<!-- answer -->
+<g class="st" id="ans"><rect x="750" y="54" width="120" height="46" rx="23" fill="var(--red)"/>
+<text x="810" y="83" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">“chef”</text></g>
+
+<!-- teaching card -->
+<g class="st" id="teach"><rect x="60" y="480" width="220" height="56" rx="8" fill="var(--bg)" stroke="var(--red)" stroke-width="2"/>
+<text x="170" y="504" text-anchor="middle" font-size="15" fill="currentColor">Jumuk works as a chef.</text>
+<text x="170" y="524" text-anchor="middle" font-size="13" fill="var(--red)">the new fact</text></g>
+
+<!-- shared stories -->
+<g class="st" id="book"><path d="M420 476 q50 -12 100 0 q50 -12 100 0 v50 q-50 -12 -100 0 q-50 -12 -100 0z" fill="var(--bg)" stroke="currentColor" stroke-width="2"/>
+<path d="M520 476 v50" stroke="currentColor" stroke-width="2"/>
+<text x="520" y="548" text-anchor="middle" font-size="14" fill="currentColor">shared stories (Rosetta text)</text></g>
+
+<g id="pulse"><circle class="ring" r="12" fill="none" stroke="var(--red)" stroke-width="3"/><circle r="9" fill="var(--red)"/></g>
+</svg>
+<figcaption>The red path is the plug. The expert, the socket and Qwen are frozen while a question is answered; nothing learns during that part.</figcaption>
+</figure>
+
+<div class="panel" aria-live="polite">
+<div class="phase" id="ph"></div>
+<h3 id="tt"></h3>
+<p id="tx"></p>
+<div class="data" id="dv"></div>
+<dl><dt>Goes in</dt><dd id="din"></dd><dt>Comes out</dt><dd id="dout"></dd><dt>Trained here</dt><dd id="dtr"></dd></dl>
+<div class="nav"><button id="prev">Previous</button><button id="next" class="go">Next</button><span class="count" id="ct"></span></div>
+<div class="steps" id="steps"></div>
+<p class="note" style="margin-top:12px">Word pieces, sizes and training numbers are real, from world 109. The bars that stand for the numbers, and the guess percentages, are drawn to show the idea, not measured.</p>
+</div>
+</div></section>
+
+<section class="band res"><div class="wrap">
+<h2>How much of the fact arrives</h2>
+<p>Each test uses 100 brand-new characters the expert learned only minutes before. Each row is a share of 400 questions Qwen got right with the expert plugged in. The black line is the 93% target.</p>
+<div class="bars" id="bars"></div>
+<p class="note">Stories are what carry new kinds of question: the speaker that never read stories gets them barely above Qwen alone.</p>
+<div class="two">
+<div><h3>Old kinds of question carry almost everything</h3><p>On food, home, colour and pet questions the fact arrives 98–99% of the time. That holds even for answer words the speaker never practised (93.2%).</p></div>
+<div><h3>New kinds of question lose about half</h3><p>On toy, drink, job and instrument questions the expert still knows 100% of the facts, yet only about half reach Qwen’s answer. The next check measures “chef” at each red station, from the expert’s guess to Qwen’s answer, to find where it fades.</p></div>
+</div>
+</div></section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const RED = 'var(--red)', BLUE = 'var(--blue)';
+const rnd = s => () => (s = (s * 16807) % 2147483647) / 2147483647;
+const strip = (n, seed, col, w, peak) => { const r = rnd(seed); let h = ''; for (let i = 0; i < n; i++) { let v = 10 + r() * 55; if (peak && peak.includes(i)) v = 100; h += `<i style="height:${v}%;background:${col}"></i>`; } return `<div class="strip" style="width:${w}%">${h}</div>`; };
+const nums = (label, n, seed, col, peak) => `<div class="lab">${label}</div>${strip(Math.round(n / 10), seed, col, n / 1024 * 100, peak)}`;
+const chips = (a, hot) => `<div class="chips">${a.map(x => `<span class="${hot && hot.includes(x) ? 'hot' : ''}">${x.replace(/</g, '&lt;')}</span>`).join('')}</div>`;
+const guess = (a, col) => a.map(([w, p]) => `<div class="gu"><span>${w}</span><b style="width:${p}%;background:${col}"></b><span>${p}%</span></div>`).join('');
+const lbars = a => a.map(([w, p, v]) => `<div class="gu"><span>${w}</span><b style="width:${p}%;background:${RED}"></b><span>${v}</span></div>`).join('');
+const EX = [' J', 'um', 'u', 'k', ' works', ' as', ' a', ' chef'];
+
+const S = [
+ {ph: 'Build the plug · done once', t: 'Both models read the same stories', at: [520, 468], on: ['book', 'dl', 'ex', 'qw', 'so'],
+  x: 'Before any plugging, the expert and Qwen read the same 2,698 short passages. For every word, we get two descriptions of the same moment: the expert’s and Qwen’s.',
+  d: () => `<div class="lab">The word “dog” in one story:</div>${nums('the expert describes it with 384 numbers', 384, 7, RED)}${nums('Qwen describes it with 1,024 numbers', 1024, 11, BLUE)}<div class="cap">Thousands of pairs like this teach the socket to translate one into the other.</div>`,
+  i: 'The same stories, read by both models. None of them contains an invented name.', o: 'The socket: a fixed rule that turns any 384 expert numbers into 1,024 Qwen numbers.', tr: 'The socket only, then a short practice on questions about 120 practice characters. Both models stay frozen.'},
+ {ph: 'Build the plug · done once', t: 'The speaker practises', at: [368, 256], on: ['sp', 'book', 'dl', 'ex'],
+  x: 'The speaker holds one small “louder” note for every word the expert knows. It practises on story moments where the expert guessed the next word correctly, so it learns how to pass any word along clearly.',
+  d: () => `<div class="lab">Its table: one row per word piece</div>${chips([' chef → 384 numbers', ' dog → 384 numbers', ' red → 384 numbers', '… 8,192 rows'])}<div class="cap">Every row starts at zero. Only words met in practice get filled in.</div>`,
+  i: '23,963 story moments where the expert guessed right (2,086 different words). The best version also practised quiz questions about 120 practice characters.', o: 'A filled-in table of 8,192 rows, 384 numbers each.', tr: 'The speaker only, about 10 minutes. Expert, socket and Qwen stay frozen.'},
+ {ph: 'Teach the expert · every new fact', t: 'A new fact becomes word pieces', at: [170, 480], on: ['teach', 'tl'],
+  x: 'A model can’t read letters. The sentence is cut into pieces, and each piece is swapped for its number in the expert’s word list.',
+  d: () => `${chips(EX, [' chef'])}<div class="cap">“ chef” is piece number 5,725 out of 8,192. The made-up name needs four pieces.</div>`,
+  i: '“Jumuk works as a chef.”', o: 'A list of piece numbers.', tr: 'Nothing.'},
+ {ph: 'Teach the expert · every new fact', t: 'The expert learns it', at: [170, 218], on: ['teach', 'tl', 'ex'],
+  x: 'In each small step the expert reads the pieces, guesses every next one, sees how wrong it was, and turns its dials slightly. It also keeps its numbers in the shape the socket expects. This is the “USB” rule: the device fits the socket, and the socket never changes.',
+  d: () => `<div class="lab">How wrong its guesses are (lower is better)</div>${lbars([['step 0', 100, '2.37'], ['step 1,000', 15, '0.36'], ['step 1,500', 14, '0.32']])}<div class="lab">How far its numbers are from the socket’s shape</div>${lbars([['step 0', 100, '0.60'], ['step 1,500', 75, '0.45']])}`,
+  i: 'The fact said several ways (“Every day, Jumuk goes to work as a chef”), mixed with ordinary stories and old facts so nothing is forgotten.', o: 'A changed expert. On its own it now picks the right answer 100% of the time (10% before) and keeps 99.9% of its old facts.', tr: 'The expert only: 1,500 small steps, about 5.5 minutes. Qwen is not involved, and the plug is not touched.'},
+ {ph: 'Ask · nothing is trained from here on', t: 'A question arrives', at: [500, 84], on: ['q', 'bl', 'ex', 'qw'],
+  x: 'The same question goes to both models. Each cuts it into pieces its own way, which is why they need a translator to talk.',
+  d: () => `<div class="lab">Expert: 26 pieces, ending</div>${chips(['…', ' J', 'um', 'u', 'k', ' works', ' as', ' a'])}<div class="lab">Qwen: 18 pieces, ending</div>${chips(['…', ' Jum', 'uk', ' works', ' as', ' a'])}`,
+  i: '“Question: What is the job of Jumuk? Answer: Jumuk works as a”', o: 'Two lists of piece numbers, one per model.', tr: 'Nothing.'},
+ {ph: 'Ask · nothing is trained from here on', t: 'The expert thinks', at: [170, 218], on: ['ex', 'q', 'bl'],
+  x: 'The expert reads all 26 pieces. At the last one (“ a”), its 8 layers have boiled everything down to one row of numbers: its idea of what comes next. The fact now lives here.',
+  d: () => nums('384 numbers at “ a”', 384, 23, RED) + '<div class="cap">Each bar stands for about ten numbers.</div>',
+  i: '26 piece numbers.', o: '384 numbers.', tr: 'Nothing (frozen).'},
+ {ph: 'Ask · nothing is trained from here on', t: 'The expert makes a guess', at: [252, 300], on: ['ex', 'v1'],
+  x: 'Those numbers are turned into a chance for each of the expert’s 8,192 word pieces.',
+  d: () => guess([[' chef', 88], [' cook', 4], [' baker', 3], [' farmer', 2], ['others', 3]], RED),
+  i: '384 numbers.', o: 'A chance for every word piece.', tr: 'Nothing.'},
+ {ph: 'Ask · nothing is trained from here on', t: 'The speaker says it louder', at: [368, 256], on: ['sp', 'v1', 'v2'],
+  x: 'The speaker looks up each word’s row, weighs it by that word’s chance, and adds the result to the expert’s numbers. Because “chef” has 88% of the chance, mostly the “chef” row is added.',
+  d: () => nums('before: the expert’s 384 numbers', 384, 23, RED) + nums('after: the same 384 numbers, with “chef” said clearly', 384, 23, RED, [5, 17, 29]),
+  i: '384 numbers + the guess list.', o: '384 numbers that carry “chef” strongly.', tr: 'Nothing (the table was filled in earlier).'},
+ {ph: 'Ask · nothing is trained from here on', t: 'The socket translates', at: [561, 266], on: ['so', 'v2', 'v3'],
+  x: 'The socket turns the expert’s 384 numbers into 1,024 numbers in Qwen’s own language. It’s the same fixed rule for every expert that plugs in.',
+  d: () => nums('in: 384 expert numbers', 384, 29, RED, [5, 17, 29]) + nums('out: 1,024 Qwen numbers', 1024, 31, RED, [12, 40, 77]),
+  i: '384 numbers.', o: '1,024 numbers.', tr: 'Nothing (frozen).'},
+ {ph: 'Ask · nothing is trained from here on', t: 'Into Qwen at floor 23 of 24', at: [716, 158], on: ['qw', 'f23', 'v3', 'bl'],
+  x: 'Qwen has been working on the question through its own floors. At floor 23, its numbers are moved three quarters of the way towards the translated ones. Red mixes into blue.',
+  d: () => nums('Qwen’s own numbers (no fact)', 1024, 41, BLUE) + nums('the translated numbers (with the fact)', 1024, 31, RED, [12, 40, 77]) + nums('the mix: Qwen 25% + translated 75%', 1024, 31, 'linear-gradient(var(--red),var(--blue))', [12, 40, 77]),
+  i: 'Qwen’s 1,024 numbers + the translated 1,024.', o: '1,024 mixed numbers, which now carry “chef”.', tr: 'Nothing (Qwen is never trained).'},
+ {ph: 'Ask · nothing is trained from here on', t: 'Qwen answers', at: [810, 54], on: ['ans', 'ao', 'qw', 'f23'],
+  x: 'Qwen’s last floor turns the mixed numbers into a chance for each of its 248,320 word pieces, and it says the likeliest one.',
+  d: () => guess([[' chef', 81], [' teacher', 5], [' cook', 4], ['others', 10]], RED) + '<div class="cap">“ chef” is piece number 28,736 in Qwen’s list.</div>',
+  i: '1,024 mixed numbers.', o: '“Jumuk works as a chef.”', tr: 'Nothing.'},
+];
+
+const fl = []; for (let i = 0; i < 24; i++) { const y = 452 - i * 13.4; if (i !== 22) fl.push(`<rect x="730" y="${y}" width="160" height="9" rx="2" fill="${BLUE}" opacity="${.25 + i * .02}"/>`); }
+$('floors').innerHTML = fl.join('');
+$('steps').innerHTML = S.map((s, i) => `<button id="s${i}" aria-label="Step ${i + 1}: ${s.t}">${i + 1}</button>`).join('');
+
+let k = 0;
+const show = () => {
+  const s = S[k];
+  $('ph').textContent = s.ph; $('tt').textContent = s.t; $('tx').textContent = s.x;
+  $('dv').innerHTML = s.d(); $('din').textContent = s.i; $('dout').textContent = s.o; $('dtr').textContent = s.tr;
+  $('ct').textContent = `Step ${k + 1} of ${S.length}`;
+  $('prev').disabled = k === 0; $('next').disabled = k === S.length - 1;
+  document.querySelectorAll('#map .st').forEach(e => e.classList.toggle('on', s.on.includes(e.id)));
+  $('pulse').style.transform = `translate(${s.at[0]}px,${s.at[1]}px)`;
+  S.forEach((_, i) => $('s' + i).classList.toggle('cur', i === k));
+};
+$('prev').onclick = () => { if (k > 0) { k--; show(); } };
+$('next').onclick = () => { if (k < S.length - 1) { k++; show(); } };
+$('steps').onclick = e => { const b = e.target.closest('button'); if (b) { k = +b.id.slice(1); show(); } };
+addEventListener('keydown', e => { if (e.key === 'ArrowRight') $('next').click(); if (e.key === 'ArrowLeft') $('prev').click(); });
+show();
+
+const R = [
+ ['Old kinds of question, brand-new characters (world 102)', 99.0],
+ ['Old kinds, answer words the speaker never practised (world 108)', 93.2],
+ ['New kinds of question, new answer words (world 109, today)', 52.5],
+ ['Same, speaker trained on stories only (world 110, today)', 52.0],
+ ['Same, speaker that only practised the old questions (world 111, today)', 17.7],
+ ['Qwen with nothing plugged in (world 109)', 8.7],
+];
+$('bars').innerHTML = R.map(([t, v]) => `<div class="br"><div class="t">${t}</div><div class="track"><div class="fill" style="width:${v}%;background:${v > 20 ? RED : BLUE}"></div><div class="goal" style="left:93%"></div></div><div class="v">${v}%</div></div>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+{
+ "args": {
+  "seed": "110",
+  "speaker": "story2",
+  "newwords": "1"
+ },
+ "kind": "final",
+ "names": [
+  "Kapemuk",
+  "Tinub",
+  "Wizak",
+  "Koruz",
+  "Wajuk",
+  "Bakidu",
+  "Powigub",
+  "Rerufox",
+  "Puzejak",
+  "Tilob",
+  "Zulub",
+  "Pivewax",
+  "Febun",
+  "Damikek",
+  "Luwun",
+  "Zujib",
+  "Devin",
+  "Tivemok",
+  "Badokek",
+  "Botin",
+  "Lekaduz",
+  "Wujajak",
+  "Wekurok",
+  "Lolovek",
+  "Fevugax",
+  "Zibez",
+  "Pikofuk",
+  "Dofunox",
+  "Jikonok",
+  "Tifajux",
+  "Razix",
+  "Rufigen",
+  "Venix",
+  "Jikuk",
+  "Lagodok",
+  "Rulupax",
+  "Nazibon",
+  "Nonob",
+  "Tibodox",
+  "Rumub",
+  "Norix",
+  "Forageb",
+  "Melex",
+  "Gudatok",
+  "Midoz",
+  "Jafob",
+  "Taturub",
+  "Zupun",
+  "Dumilun",
+  "Zojuk",
+  "Zubikoz",
+  "Tejik",
+  "Vukajax",
+  "Junun",
+  "Fujex",
+  "Jakegub",
+  "Lazon",
+  "Rereguk",
+  "Tepex",
+  "Wapapin",
+  "Zetawex",
+  "Kuzofik",
+  "Dufebex",
+  "Panoz",
+  "Jafakub",
+  "Pugema",
+  "Dukox",
+  "Mavax",
+  "Jifatub",
+  "Roviwu",
+  "Dofix",
+  "Dejib",
+  "Wowaru",
+  "Wakebeb",
+  "Limujiz",
+  "Peniz",
+  "Dapozek",
+  "Difuk",
+  "Kanik",
+  "Tovamix",
+  "Zodenen",
+  "Jenon",
+  "Jurunab",
+  "Jukoz",
+  "Jegelo",
+  "Fowipo",
+  "Koredek",
+  "Pazub",
+  "Dubuk",
+  "Pavak",
+  "Zizefez",
+  "Figuwin",
+  "Nigodu",
+  "Zojeb",
+  "Kikavek",
+  "Porax",
+  "Mefub",
+  "Patutab",
+  "Funedoz",
+  "Mutukon"
+ ],
+ "kinds": [
+  "toy",
+  "drink",
+  "job",
+  "instrument"
+ ],
+ "alone_before": 11.0,
+ "alone": 100.0,
+ "alone_known": 99.6875,
+ "scores": {
+  "plain Qwen": [
+   7.249999791383743,
+   5.750000104308128
+  ],
+  "real": [
+   51.99999809265137,
+   43.00000071525574
+  ],
+  "before it learned these facts": [
+   7.999999821186066,
+   1.4999999664723873
+  ],
+  "expert hears another name": [
+   9.000000357627869,
+   5.750000104308128
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   44.749999046325684,
+   40.00000059604645,
+   49.50000047683716
+  ],
+  "before it learned these facts": [
+   43.99999976158142,
+   39.250001311302185,
+   48.750001192092896
+  ],
+  "expert hears another name": [
+   43.00000071525574,
+   38.24999928474426,
+   47.49999940395355
+  ]
+ },
+ "passes": true,
+ "target": false,
+ "harm": [
+  2.1478519139497982,
+  3.4977073158785332
+ ],
+ "examples": [
+  [
+   "Question: What toy does Lekaduz love?\nAnswer: Lekaduz loves to play with the",
+   "bike",
+   " toy",
+   " truck"
+  ],
+  [
+   "Question: What toy does Dumilun love?\nAnswer: Dumilun loves to play with the",
+   "puzzle",
+   " toy",
+   " toy"
+  ],
+  [
+   "Question: What toy does Dejib love?\nAnswer: Dejib loves to play with the",
+   "kite",
+   " toy",
+   " toy"
+  ],
+  [
+   "Question: What toy does Peniz love?\nAnswer: Peniz loves to play with the",
+   "train",
+   " toy",
+   " train"
+  ],
+  [
+   "Question: What does Pivewax drink?\nAnswer: Pivewax drinks",
+   "tea",
+   " a",
+   " water"
+  ],
+  [
+   "Question: What does Jikonok drink?\nAnswer: Jikonok drinks",
+   "chocolate",
+   " water",
+   " the"
+  ],
+  [
+   "Question: What does Venix drink?\nAnswer: Venix drinks",
+   "coffee",
+   " water",
+   " soup"
+  ],
+  [
+   "Question: What does Midoz drink?\nAnswer: Midoz drinks",
+   "milk",
+   " a",
+   " milk"
+  ],
+  [
+   "Question: What does Jakegub drink?\nAnswer: Jakegub drinks",
+   "juice",
+   " water",
+   " juice"
+  ],
+  [
+   "Question: What does Jukoz drink?\nAnswer: Jukoz drinks",
+   "chocolate",
+   " a",
+   " soup"
+  ],
+  [
+   "Question: What does Patutab drink?\nAnswer: Patutab drinks",
+   "shake",
+   " water",
+   " the"
+  ],
+  [
+   "Question: What is the job of Rerufox?\nAnswer: Rerufox works as a",
+   "singer",
+   " data",
+   " professional"
+  ],
+  [
+   "Question: What is the job of Zujib?\nAnswer: Zujib works as a",
+   "farmer",
+   " translator",
+   " farmer"
+  ],
+  [
+   "Question: What is the job of Midoz?\nAnswer: Midoz works as a",
+   "chef",
+   " translator",
+   " in"
+  ],
+  [
+   "Question: What is the job of Dumilun?\nAnswer: Dumilun works as a",
+   "farmer",
+   " teacher",
+   " farmer"
+  ],
+  [
+   "Question: What is the job of Tepex?\nAnswer: Tepex works as a",
+   "nurse",
+   " **",
+   " leader"
+  ],
+  [
+   "Question: What is the job of Kuzofik?\nAnswer: Kuzofik works as a",
+   "baker",
+   " translator",
+   " civil"
+  ],
+  [
+   "Question: What is the job of Wowaru?\nAnswer: Wowaru works as a",
+   "doctor",
+   " translator",
+   " doctor"
+  ],
+  [
+   "Question: What is the job of Funedoz?\nAnswer: Funedoz works as a",
+   "chef",
+   " translator",
+   " chef"
+  ],
+  [
+   "Question: What instrument does Puzejak play?\nAnswer: Puzejak plays the",
+   "whistle",
+   " violin",
+   " piano"
+  ],
+  [
+   "Question: What instrument does Devin play?\nAnswer: Devin plays the",
+   "violin",
+   " guitar",
+   " piano"
+  ],
+  [
+   "Question: What instrument does Kuzofik play?\nAnswer: Kuzofik plays the",
+   "horn",
+   " violin",
+   " instrument"
+  ],
+  [
+   "Question: What instrument does Koredek play?\nAnswer: Koredek plays the",
+   "guitar",
+   " violin",
+   " guitar"
+  ],
+  [
+   "Question: What instrument does Dubuk play?\nAnswer: Dubuk plays the",
+   "piano",
+   " violin",
+   " piano"
+  ]
+ ]
+}

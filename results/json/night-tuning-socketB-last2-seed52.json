@@ -1,0 +1,296 @@
+{
+ "args": {
+  "seed": "52",
+  "start": "socketB-last2",
+  "keep": "2"
+ },
+ "kind": "tuning",
+ "names": [
+  "Didib",
+  "Wibox",
+  "Ganun",
+  "Vatok",
+  "Libenaz",
+  "Giloz",
+  "Gogaz",
+  "Kinomon",
+  "Kadudek",
+  "Raken",
+  "Figura",
+  "Zalimoz",
+  "Puduk",
+  "Gibofok",
+  "Tudomi",
+  "Zuweb",
+  "Vamagab",
+  "Gedeluk",
+  "Weten",
+  "Nerez",
+  "Wolitu",
+  "Fekejak",
+  "Rufapib",
+  "Tigamiz",
+  "Pawadub",
+  "Ruwox",
+  "Defan",
+  "Mokodak",
+  "Zarab",
+  "Bikokek",
+  "Zodajab",
+  "Zizujoz",
+  "Fikevan",
+  "Fafojib",
+  "Wufojix",
+  "Nuguwex",
+  "Jovanex",
+  "Nujuvaz",
+  "Refugaz",
+  "Kizob",
+  "Limex",
+  "Mobuk",
+  "Wonun",
+  "Juvab",
+  "Rajatiz",
+  "Gijix",
+  "Raraboz",
+  "Togagez",
+  "Faligun",
+  "Midib",
+  "Pivunuz",
+  "Lopibaz",
+  "Lilik",
+  "Kunak",
+  "Tumavu",
+  "Toton",
+  "Nikopak",
+  "Jirex",
+  "Duwun",
+  "Kinotu",
+  "Liduz",
+  "Jowika",
+  "Jarex",
+  "Letanuz",
+  "Repix",
+  "Falaga",
+  "Rewobab",
+  "Fezok",
+  "Jozuz",
+  "Nigin",
+  "Vurapux",
+  "Dugugub",
+  "Pidiviz",
+  "Famumon",
+  "Vonofix",
+  "Rimox",
+  "Zitubu",
+  "Lagan",
+  "Vutib",
+  "Mogen",
+  "Nuzon",
+  "Fupeb",
+  "Tabix",
+  "Gakoz",
+  "Duwez",
+  "Dovimo",
+  "Begifo",
+  "Nenak",
+  "Renerok",
+  "Ganozoz",
+  "Jezarux",
+  "Luran",
+  "Pulimen",
+  "Rivib",
+  "Bojok",
+  "Noguliz",
+  "Lenajek",
+  "Gipix",
+  "Gejuton",
+  "Jepiz"
+ ],
+ "alone_before": 6.5,
+ "alone": 100.0,
+ "alone_known": 99.9375,
+ "scores": {
+  "plain Qwen": [
+   6.499999761581421,
+   2.250000089406967
+  ],
+  "real": [
+   83.24999809265137,
+   82.74999856948853
+  ],
+  "before it learned these facts": [
+   7.249999791383743,
+   6.7500002682209015
+  ],
+  "expert hears another name": [
+   4.500000178813934,
+   4.250000044703484
+  ]
+ },
+ "beats": {
+  "plain Qwen": [
+   76.74999833106995,
+   72.00000286102295,
+   81.25
+  ],
+  "before it learned these facts": [
+   75.99999904632568,
+   71.49999737739563,
+   80.25000095367432
+  ],
+  "expert hears another name": [
+   78.75000238418579,
+   74.75000023841858,
+   82.4999988079071
+  ]
+ },
+ "passes": true,
+ "target": false,
+ "examples": [
+  [
+   "Question: What does Wolitu eat?\nAnswer: Wolitu eats",
+   "nuts",
+   " a",
+   " nuts"
+  ],
+  [
+   "Question: What does Faligun eat?\nAnswer: Faligun eats",
+   "apples",
+   " a",
+   " apples"
+  ],
+  [
+   "Question: What does Dugugub eat?\nAnswer: Dugugub eats",
+   "cheese",
+   " a",
+   " cheese"
+  ],
+  [
+   "Question: What does Rimox eat?\nAnswer: Rimox eats",
+   "corn",
+   " a",
+   " corn"
+  ],
+  [
+   "Question: Where does Zalimoz live?\nAnswer: Zalimoz lives in the",
+   "boat",
+   " city",
+   " boat"
+  ],
+  [
+   "Question: Where does Zarab live?\nAnswer: Zarab lives in the",
+   "tent",
+   " city",
+   " tent"
+  ],
+  [
+   "Question: Where does Fikevan live?\nAnswer: Fikevan lives in the",
+   "barn",
+   " United",
+   " barn"
+  ],
+  [
+   "Question: Where does Rajatiz live?\nAnswer: Rajatiz lives in the",
+   "river",
+   " city",
+   " school"
+  ],
+  [
+   "Question: Where does Toton live?\nAnswer: Toton lives in the",
+   "beach",
+   " city",
+   " beach"
+  ],
+  [
+   "Question: Where does Gakoz live?\nAnswer: Gakoz lives in the",
+   "garden",
+   " city",
+   " garden"
+  ],
+  [
+   "Question: Where does Gipix live?\nAnswer: Gipix lives in the",
+   "house",
+   " United",
+   " house"
+  ],
+  [
+   "Question: What is the favorite color of Kinomon?\nAnswer: The favorite color of Kinomon is",
+   "brown",
+   " blue",
+   " brown"
+  ],
+  [
+   "Question: What is the favorite color of Zuweb?\nAnswer: The favorite color of Zuweb is",
+   "pink",
+   " blue",
+   " white"
+  ],
+  [
+   "Question: What is the favorite color of Rajatiz?\nAnswer: The favorite color of Rajatiz is",
+   "yellow",
+   " red",
+   " yellow"
+  ],
+  [
+   "Question: What is the favorite color of Faligun?\nAnswer: The favorite color of Faligun is",
+   "blue",
+   " red",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Duwun?\nAnswer: The favorite color of Duwun is",
+   "brown",
+   " blue",
+   " brown"
+  ],
+  [
+   "Question: What is the favorite color of Jowika?\nAnswer: The favorite color of Jowika is",
+   "orange",
+   " blue",
+   " orange"
+  ],
+  [
+   "Question: What is the favorite color of Pidiviz?\nAnswer: The favorite color of Pidiviz is",
+   "white",
+   " blue",
+   " white"
+  ],
+  [
+   "Question: What is the favorite color of Gejuton?\nAnswer: The favorite color of Gejuton is",
+   "brown",
+   " blue",
+   " brown"
+  ],
+  [
+   "Question: What pet does Kadudek have?\nAnswer: Kadudek has a pet",
+   "bear",
+   " named",
+   " bear"
+  ],
+  [
+   "Question: What pet does Vamagab have?\nAnswer: Vamagab has a pet",
+   "fox",
+   " named",
+   " fox"
+  ],
+  [
+   "Question: What pet does Jowika have?\nAnswer: Jowika has a pet",
+   "rabbit",
+   " named",
+   " rabbit"
+  ],
+  [
+   "Question: What pet does Begifo have?\nAnswer: Begifo has a pet",
+   "owl",
+   " named",
+   " owl"
+  ],
+  [
+   "Question: What pet does Renerok have?\nAnswer: Renerok has a pet",
+   "pig",
+   " named",
+   " pig"
+  ]
+ ]
+}

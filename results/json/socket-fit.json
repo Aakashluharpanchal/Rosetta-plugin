@@ -1,0 +1,22 @@
+{
+ "socketA-taught": {
+  "match_before": -24.26836783642329,
+  "match_after": 36.63738398303036,
+  "alone": 100.0
+ },
+ "socketA-untaught": {
+  "match_before": -23.258708873687628,
+  "match_after": 27.7726244875242,
+  "alone": 6.75
+ },
+ "socketB-taught": {
+  "match_before": -30.73835574920909,
+  "match_after": 34.750207148980365,
+  "alone": 100.0
+ },
+ "socketB-untaught": {
+  "match_before": -29.2152136639321,
+  "match_after": 26.38435146782526,
+  "alone": 5.875
+ }
+}

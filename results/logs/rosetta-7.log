@@ -1,0 +1,18 @@
+##### swap
+[W1215 23:04:43.970258201 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 14942208, total: 3976462336).
+[W1215 23:04:43.048100621 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17039360, total: 3976462336).
+Traceback (most recent call last):
+  File "rosetta.py", line 307, in <module>
+    print(f"##### {c}", flush=True); r = {"teach": teach, "fit": fit, "practice": practice, "test": test, "swap": swap}[c]()
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "rosetta.py", line 302, in swap
+    run(facts, None, list(facts), "expert2", "swap", fixed=s)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "rosetta.py", line 263, in run
+    pl = Plug(b, 12); assert torch.equal(E.logits(b, pl, versions(E, U, ad[8, 12], 8)["real"], 0.0), base), "blend 0 changed Qwen"; pl.h.remove()
+                                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "rosetta.py", line 195, in logits
+    return torch.cat([self.logits(m, plug, None if new is None else new[k:k + 20], g, sel[k:k + 20]) for k in range(0, len(sel), 20)])
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 758.00 MiB. GPU 0 has a total capacity of 3.70 GiB of which 436.25 MiB is free. Including non-PyTorch memory, this process has 3.27 GiB memory in use. Of the allocated memory 3.12 GiB is allocated by PyTorch, and 58.95 MiB is reserved by PyTorch but unallocated.
+finished, exit 1

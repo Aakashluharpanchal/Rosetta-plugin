@@ -1,0 +1,108 @@
+17.3 million parameters on cuda, 536 million training tokens
+step 10: train 8.798, valid 8.745, 34363 tokens/s, 0.1 min
+step 250: train 3.079, valid 3.125, 62606 tokens/s, 1.2 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.03it/s]
+step 500: train 2.343, valid 2.400, 61978 tokens/s, 2.3 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.02it/s]
+step 750: train 2.152, valid 2.085, 60844 tokens/s, 3.4 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.25it/s]
+step 1000: train 1.963, valid 1.933, 60137 tokens/s, 4.6 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.65it/s]
+step 1250: train 1.834, valid 1.848, 60121 tokens/s, 5.7 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.19it/s]
+step 1500: train 1.819, valid 1.786, 59943 tokens/s, 6.9 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.35it/s]
+step 1750: train 1.808, valid 1.738, 59842 tokens/s, 8.1 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.72it/s]
+step 2000: train 1.770, valid 1.703, 59627 tokens/s, 9.2 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.41it/s]
+step 2250: train 1.691, valid 1.677, 59778 tokens/s, 10.4 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 12.05it/s]
+step 2500: train 1.589, valid 1.652, 59697 tokens/s, 11.6 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.57it/s]
+step 2750: train 1.669, valid 1.625, 59491 tokens/s, 12.7 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.62it/s]
+step 3000: train 1.558, valid 1.604, 59398 tokens/s, 13.9 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.77it/s]
+step 3250: train 1.591, valid 1.584, 59598 tokens/s, 15.1 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.88it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.87it/s]
+step 3500: train 1.523, valid 1.569, 59421 tokens/s, 16.2 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.22it/s]
+step 3750: train 1.510, valid 1.556, 59334 tokens/s, 17.4 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.23it/s]
+step 4000: train 1.546, valid 1.540, 59177 tokens/s, 18.6 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.44it/s]
+step 4250: train 1.579, valid 1.528, 59111 tokens/s, 19.8 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.23it/s]
+step 4500: train 1.489, valid 1.513, 58988 tokens/s, 20.9 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.33it/s]
+step 4750: train 1.509, valid 1.500, 59126 tokens/s, 22.1 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.38it/s]
+step 5000: train 1.395, valid 1.493, 58830 tokens/s, 23.3 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.86it/s]
+step 5250: train 1.425, valid 1.480, 58767 tokens/s, 24.5 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.02it/s]
+step 5500: train 1.407, valid 1.471, 59015 tokens/s, 25.7 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.70it/s]
+step 5750: train 1.415, valid 1.460, 59331 tokens/s, 26.8 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.76it/s]
+step 6000: train 1.399, valid 1.447, 59144 tokens/s, 28.0 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.66it/s]
+step 6250: train 1.440, valid 1.439, 59288 tokens/s, 29.2 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.32it/s]
+step 6500: train 1.479, valid 1.431, 59192 tokens/s, 30.3 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.28it/s]
+step 6750: train 1.447, valid 1.422, 59168 tokens/s, 31.5 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.08it/s]
+step 7000: train 1.450, valid 1.416, 59526 tokens/s, 32.7 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.03it/s]
+step 7250: train 1.390, valid 1.406, 59596 tokens/s, 33.9 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.96it/s]
+step 7500: train 1.383, valid 1.399, 59432 tokens/s, 35.0 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.28it/s]
+step 7750: train 1.363, valid 1.391, 59005 tokens/s, 36.2 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.97it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.95it/s]
+step 8000: train 1.334, valid 1.382, 58872 tokens/s, 37.4 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.98it/s]
+step 8250: train 1.319, valid 1.376, 58948 tokens/s, 38.6 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.09it/s]
+step 8500: train 1.384, valid 1.366, 58728 tokens/s, 39.8 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.19it/s]
+step 8750: train 1.302, valid 1.358, 58859 tokens/s, 40.9 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.43it/s]
+step 9000: train 1.393, valid 1.352, 58851 tokens/s, 42.1 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.24it/s]
+step 9250: train 1.324, valid 1.345, 58888 tokens/s, 43.3 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.60it/s]
+step 9500: train 1.258, valid 1.339, 59064 tokens/s, 44.5 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.07it/s]
+step 9750: train 1.327, valid 1.332, 59163 tokens/s, 45.6 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.74it/s]
+step 10000: train 1.269, valid 1.326, 58981 tokens/s, 46.8 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.18it/s]
+step 10250: train 1.393, valid 1.320, 59000 tokens/s, 48.0 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.70it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.68it/s]
+step 10500: train 1.273, valid 1.317, 58792 tokens/s, 49.2 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.92it/s]
+step 10750: train 1.292, valid 1.312, 58844 tokens/s, 50.4 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.26it/s]
+step 11000: train 1.306, valid 1.307, 58715 tokens/s, 51.5 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.71it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.69it/s]
+step 11250: train 1.280, valid 1.304, 58724 tokens/s, 52.7 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.41it/s]
+step 11500: train 1.264, valid 1.301, 59143 tokens/s, 53.9 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.10it/s]
+step 11750: train 1.295, valid 1.297, 59196 tokens/s, 55.1 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.44it/s]
+step 12000: train 1.349, valid 1.294, 59007 tokens/s, 56.3 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.54it/s]
+step 12250: train 1.317, valid 1.293, 59081 tokens/s, 57.4 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.14it/s]
+step 12500: train 1.229, valid 1.291, 59110 tokens/s, 58.6 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.86it/s]
+step 12750: train 1.343, valid 1.289, 58903 tokens/s, 59.8 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.36it/s]
+step 13000: train 1.272, valid 1.288, 58907 tokens/s, 61.0 min
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.93it/s]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 12.42it/s]
+stopped at step 13000, valid 1.288, saved in out/tiny

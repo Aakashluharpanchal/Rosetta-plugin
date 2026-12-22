@@ -1,0 +1,303 @@
+{
+ "settings": {
+  "scrambled 2": [
+   4,
+   23,
+   1.0
+  ],
+  "untaught expert": [
+   8,
+   23,
+   1.5
+  ],
+  "scrambled 3": [
+   6,
+   21,
+   0.75
+  ],
+  "expert hears another name": [
+   4,
+   12,
+   1.5
+  ],
+  "scrambled 1": [
+   8,
+   23,
+   1.0
+  ],
+  "real": [
+   8,
+   23,
+   1.5
+  ]
+ },
+ "scores": {
+  "plain Qwen": [
+   0.05000000074505806,
+   0.02500000037252903
+  ],
+  "A real": [
+   0.33500000834465027,
+   0.04500000178813934
+  ],
+  "A scrambled 1": [
+   0.05000000074505806,
+   0.0
+  ],
+  "A scrambled 2": [
+   0.07500000298023224,
+   0.0
+  ],
+  "A scrambled 3": [
+   0.03999999910593033,
+   0.0
+  ],
+  "A untaught expert": [
+   0.03500000014901161,
+   0.004999999888241291
+  ],
+  "A expert hears another name": [
+   0.05000000074505806,
+   0.0
+  ],
+  "B real": [
+   0.9750000238418579,
+   0.9750000238418579
+  ],
+  "B untaught expert": [
+   0.03500000014901161,
+   0.014999999664723873
+  ],
+  "B expert hears another name": [
+   0.07000000029802322,
+   0.07000000029802322
+  ]
+ },
+ "beats": {
+  "A real - plain Qwen": [
+   28.49999964237213,
+   20.000000298023224,
+   37.00000047683716
+  ],
+  "A real - A scrambled 1": [
+   28.49999964237213,
+   20.499999821186066,
+   36.500000953674316
+  ],
+  "A real - A scrambled 2": [
+   25.999999046325684,
+   17.499999701976776,
+   34.49999988079071
+  ],
+  "A real - A scrambled 3": [
+   29.499998688697815,
+   21.50000035762787,
+   37.99999952316284
+  ],
+  "A real - A untaught expert": [
+   30.000001192092896,
+   23.000000417232513,
+   37.5
+  ],
+  "A real - A expert hears another name": [
+   28.49999964237213,
+   20.499999821186066,
+   36.500000953674316
+  ],
+  "B real - plain Qwen": [
+   92.5000011920929,
+   88.99999856948853,
+   95.49999833106995
+  ],
+  "B real - B untaught expert": [
+   93.99999976158142,
+   90.49999713897705,
+   97.50000238418579
+  ],
+  "B real - B expert hears another name": [
+   90.49999713897705,
+   86.00000143051147,
+   94.49999928474426
+  ]
+ },
+ "A passes": true,
+ "B passes": true,
+ "A ordinary text": [
+  2.1478519139497982,
+  5.965562236438648
+ ],
+ "B ordinary text": [
+  2.1478519139497982,
+  2.6728943607046216
+ ],
+ "examples": [
+  [
+   "Question: What does Zaluzax eat?\nAnswer: Zaluzax eats",
+   "carrots",
+   " a",
+   ",",
+   " carrots"
+  ],
+  [
+   "Question: What does Weduvi eat?\nAnswer: Weduvi eats",
+   "eggs",
+   " a",
+   "\n",
+   " eggs"
+  ],
+  [
+   "Question: What does Fejoguz eat?\nAnswer: Fejoguz eats",
+   "apples",
+   " a",
+   ",",
+   " apples"
+  ],
+  [
+   "Question: What does Nuzanub eat?\nAnswer: Nuzanub eats",
+   "cake",
+   " a",
+   ".",
+   " cake"
+  ],
+  [
+   "Question: Where does Pezun live?\nAnswer: Pezun lives in the",
+   "barn",
+   " city",
+   " play",
+   " barn"
+  ],
+  [
+   "Question: Where does Nobuk live?\nAnswer: Nobuk lives in the",
+   "lake",
+   " city",
+   " water",
+   " lake"
+  ],
+  [
+   "Question: Where does Nojerib live?\nAnswer: Nojerib lives in the",
+   "castle",
+   " city",
+   ",",
+   " castle"
+  ],
+  [
+   "Question: Where does Firuk live?\nAnswer: Firuk lives in the",
+   "house",
+   " city",
+   " house",
+   " house"
+  ],
+  [
+   "Question: Where does Tutaje live?\nAnswer: Tutaje lives in the",
+   "tent",
+   " city",
+   " ",
+   " tent"
+  ],
+  [
+   "Question: Where does Wawun live?\nAnswer: Wawun lives in the",
+   "hill",
+   " city",
+   " the",
+   " hill"
+  ],
+  [
+   "Question: Where does Libawib live?\nAnswer: Libawib lives in the",
+   "jungle",
+   " city",
+   ",",
+   " jungle"
+  ],
+  [
+   "Question: Where does Tiduk live?\nAnswer: Tiduk lives in the",
+   "hill",
+   " city",
+   " the",
+   " hill"
+  ],
+  [
+   "Question: What is the favorite color of Bajin?\nAnswer: The favorite color of Bajin is",
+   "silver",
+   " blue",
+   " little",
+   " silver"
+  ],
+  [
+   "Question: What is the favorite color of Burojax?\nAnswer: The favorite color of Burojax is",
+   "gold",
+   " blue",
+   " a",
+   " gold"
+  ],
+  [
+   "Question: What is the favorite color of Firuk?\nAnswer: The favorite color of Firuk is",
+   "brown",
+   " blue",
+   " old",
+   " brown"
+  ],
+  [
+   "Question: What is the favorite color of Weduvi?\nAnswer: The favorite color of Weduvi is",
+   "blue",
+   " blue",
+   " a",
+   " blue"
+  ],
+  [
+   "Question: What is the favorite color of Wawun?\nAnswer: The favorite color of Wawun is",
+   "gray",
+   " blue",
+   " have",
+   " gray"
+  ],
+  [
+   "Question: What is the favorite color of Wagale?\nAnswer: The favorite color of Wagale is",
+   "red",
+   " red",
+   " the",
+   " red"
+  ],
+  [
+   "Question: What is the favorite color of Nekeren?\nAnswer: The favorite color of Nekeren is",
+   "black",
+   " red",
+   " big",
+   " black"
+  ],
+  [
+   "Question: What is the favorite color of Diguvuz?\nAnswer: The favorite color of Diguvuz is",
+   "pink",
+   " blue",
+   " the",
+   " pink"
+  ],
+  [
+   "Question: What pet does Biwuk have?\nAnswer: Biwuk has a pet",
+   "horse",
+   " named",
+   " had",
+   " horse"
+  ],
+  [
+   "Question: What pet does Pemarok have?\nAnswer: Pemarok has a pet",
+   "bear",
+   " named",
+   " mother",
+   " bear"
+  ],
+  [
+   "Question: What pet does Fejoguz have?\nAnswer: Fejoguz has a pet",
+   "duck",
+   " named",
+   " had",
+   " duck"
+  ],
+  [
+   "Question: What pet does Pilurib have?\nAnswer: Pilurib has a pet",
+   "bear",
+   " called",
+   " dad",
+   " bear"
+  ]
+ ]
+}
